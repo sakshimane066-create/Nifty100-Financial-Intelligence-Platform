@@ -1,0 +1,588 @@
+{
+  "info": {
+    "name": "Nifty 100 Financial Intelligence API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Read-only JSON API over the Nifty 100 analytics database. Market data (P/E, market cap) is SIMULATED. Figures in Rs Crore unless stated."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "health",
+      "item": [
+        {
+          "name": "GET /api/v1/health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/health",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "health"
+              ],
+              "query": []
+            },
+            "description": "Server health: status, row counts of every table, uptime and version. 503 if the database is unavailable."
+          }
+        }
+      ]
+    },
+    {
+      "name": "companies",
+      "item": [
+        {
+          "name": "GET /api/v1/companies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies"
+              ],
+              "query": [
+                {
+                  "key": "sector",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "market_cap_category",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "search",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "All companies with id, name, sector, sub-sector and latest ROE / ROCE. Filters: sector, market_cap_category, search (name or ticker)."
+          }
+        },
+        {
+          "name": "GET /api/v1/companies/{ticker}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Full company profile: master data, sector, KPIs for the year (default latest), pros / cons and peer groups."
+          }
+        },
+        {
+          "name": "GET /api/v1/companies/{ticker}/pl",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS/pl",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS",
+                "pl"
+              ],
+              "query": [
+                {
+                  "key": "from_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "to_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Annual P&L rows (YYYY-MM labels). Optional from_year / to_year (YYYY or YYYY-MM)."
+          }
+        },
+        {
+          "name": "GET /api/v1/companies/{ticker}/bs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS/bs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS",
+                "bs"
+              ],
+              "query": [
+                {
+                  "key": "from_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "to_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Balance sheet rows. Note: SBIN has none in the source data (empty list)."
+          }
+        },
+        {
+          "name": "GET /api/v1/companies/{ticker}/cashflow",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS/cashflow",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS",
+                "cashflow"
+              ],
+              "query": [
+                {
+                  "key": "from_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "to_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Cash flow rows: CFO, CFI, CFF, net cash flow."
+          }
+        },
+        {
+          "name": "GET /api/v1/companies/{ticker}/ratios",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS/ratios",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS",
+                "ratios"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Computed KPIs per year (default all years)."
+          }
+        }
+      ]
+    },
+    {
+      "name": "documents",
+      "item": [
+        {
+          "name": "GET /api/v1/companies/{ticker}/documents",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS/documents",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS",
+                "documents"
+              ],
+              "query": [
+                {
+                  "key": "from_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "to_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Annual-report links. `is_url_valid` means the URL is well-formed (http/https); link liveness is not checked by the API."
+          }
+        }
+      ]
+    },
+    {
+      "name": "screener",
+      "item": [
+        {
+          "name": "GET /api/v1/screener",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/screener",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "screener"
+              ],
+              "query": [
+                {
+                  "key": "min_roe",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "max_de",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "min_fcf",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "sector",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "min_rev_cagr_5yr",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "min_cagr",
+                  "value": "",
+                  "disabled": true,
+                  "description": "alias of min_rev_cagr_5yr"
+                },
+                {
+                  "key": "min_pat_cagr_5yr",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "max_pe",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "limit",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Screen the universe; results ranked by composite score. P/E is from the SIMULATED market dataset. Invalid parameters return 400."
+          }
+        }
+      ]
+    },
+    {
+      "name": "sectors",
+      "item": [
+        {
+          "name": "GET /api/v1/sectors",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/sectors",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "sectors"
+              ],
+              "query": []
+            },
+            "description": "Every sector with company count and median ROE / P/E (simulated) / D/E (latest year)."
+          }
+        },
+        {
+          "name": "GET /api/v1/sectors/{sector}/companies",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/sectors/Information%20Technology/companies",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "sectors",
+                "Information%20Technology",
+                "companies"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Companies in a sector with their top 8 KPIs (default latest year)."
+          }
+        }
+      ]
+    },
+    {
+      "name": "portfolio",
+      "item": [
+        {
+          "name": "GET /api/v1/portfolio/stats",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/portfolio/stats",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "portfolio",
+                "stats"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "P10 / P25 / P50 / P75 / P90 (plus mean and std) of the 10 core KPIs across the universe."
+          }
+        }
+      ]
+    },
+    {
+      "name": "peers",
+      "item": [
+        {
+          "name": "GET /api/v1/peers/{group_name}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/peers/IT%20Services",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "peers",
+                "IT%20Services"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Every company in a peer group with its within-group percentile rank (0-1, 1 = best) for 10 metrics."
+          }
+        },
+        {
+          "name": "GET /api/v1/companies/{ticker}/peers/compare",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS/peers/compare",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS",
+                "peers",
+                "compare"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "group",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Radar data: 8 axes (0-100 within the group, 100 = best) for the company, the group average and the benchmark."
+          }
+        }
+      ]
+    },
+    {
+      "name": "valuation",
+      "item": [
+        {
+          "name": "GET /api/v1/market-cap/{ticker}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/market-cap/TCS",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "market-cap",
+                "TCS"
+              ],
+              "query": [
+                {
+                  "key": "from_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                },
+                {
+                  "key": "to_year",
+                  "value": "",
+                  "disabled": true,
+                  "description": ""
+                }
+              ]
+            },
+            "description": "Valuation multiples by calendar year (2019-2024). All values come from a SIMULATED dataset."
+          }
+        }
+      ]
+    },
+    {
+      "name": "reports",
+      "item": [
+        {
+          "name": "GET /api/v1/companies/{ticker}/tearsheet",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/companies/TCS/tearsheet",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "companies",
+                "TCS",
+                "tearsheet"
+              ],
+              "query": []
+            },
+            "description": "Pre-generated 2-page tearsheet PDF (run `python -m src.reports.run` to create it)."
+          }
+        }
+      ]
+    }
+  ]
+}

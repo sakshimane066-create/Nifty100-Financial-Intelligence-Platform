@@ -1,0 +1,93 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+BEL,0,High-Margin Compounders,0.351
+SUNPHARMA,0,High-Margin Compounders,0.433
+CIPLA,0,High-Margin Compounders,0.519
+DIVISLAB,0,High-Margin Compounders,0.586
+HAL,0,High-Margin Compounders,0.597
+GRASIM,0,High-Margin Compounders,0.737
+LT,0,High-Margin Compounders,0.741
+SIEMENS,0,High-Margin Compounders,0.762
+ICICIGI,0,High-Margin Compounders,0.791
+PIDILITIND,0,High-Margin Compounders,0.804
+HCLTECH,0,High-Margin Compounders,0.978
+BAJAJ-AUTO,0,High-Margin Compounders,1.268
+ITC,0,High-Margin Compounders,1.477
+INDIGO,0,High-Margin Compounders,1.536
+ADANIENT,0,High-Margin Compounders,1.756
+ADANIPORTS,0,High-Margin Compounders,2.136
+BHEL,0,High-Margin Compounders,2.214
+POWERGRID,0,High-Margin Compounders,3.026
+ONGC,1,Low-Return Laggards,0.482
+AMBUJACEM,1,Low-Return Laggards,0.646
+RELIANCE,1,Low-Return Laggards,0.661
+M&M,1,Low-Return Laggards,0.755
+SHREECEM,1,Low-Return Laggards,0.756
+MARUTI,1,Low-Return Laggards,0.785
+MOTHERSON,1,Low-Return Laggards,0.797
+GODREJCP,1,Low-Return Laggards,0.848
+HINDALCO,1,Low-Return Laggards,0.865
+HINDUNILVR,1,Low-Return Laggards,0.867
+JINDALSTEL,1,Low-Return Laggards,0.937
+DABUR,1,Low-Return Laggards,1.008
+TECHM,1,Low-Return Laggards,1.016
+TATASTEEL,1,Low-Return Laggards,1.037
+GAIL,1,Low-Return Laggards,1.06
+BOSCHLTD,1,Low-Return Laggards,1.078
+IOC,1,Low-Return Laggards,1.099
+EICHERMOT,1,Low-Return Laggards,1.101
+NTPC,1,Low-Return Laggards,1.102
+HEROMOTOCO,1,Low-Return Laggards,1.135
+TORNTPHARM,1,Low-Return Laggards,1.191
+LODHA,1,Low-Return Laggards,1.46
+JSWENERGY,1,Low-Return Laggards,1.545
+DLF,1,Low-Return Laggards,1.625
+NHPC,1,Low-Return Laggards,2.172
+ICICIBANK,2,Leveraged / Financials,0.77
+HDFCBANK,2,Leveraged / Financials,1.048
+CANBK,2,Leveraged / Financials,1.155
+INDUSINDBK,2,Leveraged / Financials,1.164
+BANKBARODA,2,Leveraged / Financials,1.296
+BAJAJFINSV,2,Leveraged / Financials,1.36
+SHRIRAMFIN,2,Leveraged / Financials,1.369
+AXISBANK,2,Leveraged / Financials,1.496
+CHOLAFIN,2,Leveraged / Financials,1.613
+ADANIENSOL,2,Leveraged / Financials,1.686
+BHARTIARTL,2,Leveraged / Financials,1.69
+BAJFINANCE,2,Leveraged / Financials,1.751
+KOTAKBANK,2,Leveraged / Financials,1.781
+IRFC,2,Leveraged / Financials,1.817
+RECLTD,2,Leveraged / Financials,1.838
+ADANIGREEN,2,Leveraged / Financials,1.924
+PFC,2,Leveraged / Financials,2.009
+JIOFIN,2,Leveraged / Financials,2.894
+BAJAJHLDNG,2,Leveraged / Financials,3.316
+ASIANPAINT,3,High-Quality Growth,0.979
+INFY,3,High-Quality Growth,1.02
+TCS,3,High-Quality Growth,1.023
+NESTLEIND,3,High-Quality Growth,1.046
+TATAMOTORS,3,High-Quality Growth,1.064
+BPCL,3,High-Quality Growth,1.066
+ABB,3,High-Quality Growth,1.069
+COALINDIA,3,High-Quality Growth,1.297
+ADANIPOWER,3,High-Quality Growth,1.492
+TITAN,3,High-Quality Growth,1.672
+IRCTC,3,High-Quality Growth,1.698
+TVSMOTOR,3,High-Quality Growth,1.829
+BRITANNIA,3,High-Quality Growth,1.909
+TRENT,3,High-Quality Growth,1.946
+PNB,3,High-Quality Growth,2.083
+LICI,3,High-Quality Growth,2.474
+TATAPOWER,4,Cash-Flow Growers,0.578
+HDFCLIFE,4,Cash-Flow Growers,0.9
+JSWSTEEL,4,Cash-Flow Growers,0.901
+HAVELLS,4,Cash-Flow Growers,1.013
+DMART,4,Cash-Flow Growers,1.021
+TATACONSUM,4,Cash-Flow Growers,1.139
+APOLLOHOSP,4,Cash-Flow Growers,1.153
+ICICIPRULI,4,Cash-Flow Growers,1.225
+SBILIFE,4,Cash-Flow Growers,1.299
+ATGL,4,Cash-Flow Growers,1.342
+NAUKRI,4,Cash-Flow Growers,1.404
+DRREDDY,4,Cash-Flow Growers,1.568
+SBIN,4,Cash-Flow Growers,1.995
+LTIM,4,Cash-Flow Growers,2.073

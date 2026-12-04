@@ -1,0 +1,6 @@
+[theme]
+# Light base keeps the new page background readable on every machine (even if the OS is in dark mode).
+base = "light"
+
+[browser]
+gatherUsageStats = false

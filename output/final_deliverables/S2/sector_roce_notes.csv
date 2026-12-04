@@ -1,0 +1,93 @@
+company_id,broad_sector,is_financial,fy,roce_engine_pct,roce_source_pct,diff_pts,sector_median_roce_pct,roce_vs_sector_ratio,flag,note
+BEL,Industrials,0,2024,,34.6,,10.64,,BS_SCALE_SUSPECT,Balance sheet on a different scale than the P&L (DQ-17): engine ROCE blank.
+HAL,Industrials,0,2024,,38.9,,10.64,,BS_SCALE_SUSPECT,Balance sheet on a different scale than the P&L (DQ-17): engine ROCE blank.
+INDIGO,Consumer Discretionary,0,2024,,24.5,,17.5,,BS_SCALE_SUSPECT,Balance sheet on a different scale than the P&L (DQ-17): engine ROCE blank.
+LT,Industrials,0,2024,,17.18,,10.64,,BS_SCALE_SUSPECT,Balance sheet on a different scale than the P&L (DQ-17): engine ROCE blank.
+ADANIGREEN,Energy,0,2024,7.25,96.5,-89.25,9.84,0.74,DIVERGES_FROM_SOURCE,Engine 7.2% vs source 96.5%: different definition / period (source is a snapshot; engine uses EBIT = operating profit - depreciation).
+ADANIPOWER,Energy,0,2024,18.39,32.2,-13.81,9.84,1.87,DIVERGES_FROM_SOURCE,Engine 18.4% vs source 32.2%: different definition / period (source is a snapshot; engine uses EBIT = operating profit - depreciation).
+COALINDIA,Materials,0,2024,46.2,63.6,-17.4,12.06,3.83,DIVERGES_FROM_SOURCE,Engine 46.2% vs source 63.6%: different definition / period (source is a snapshot; engine uses EBIT = operating profit - depreciation).
+EICHERMOT,Consumer Discretionary,0,2024,20.21,31.1,-10.89,17.5,1.15,DIVERGES_FROM_SOURCE,Engine 20.2% vs source 31.1%: different definition / period (source is a snapshot; engine uses EBIT = operating profit - depreciation).
+IRCTC,Consumer Discretionary,0,2024,42.83,53.8,-10.97,17.5,2.45,DIVERGES_FROM_SOURCE,Engine 42.8% vs source 53.8%: different definition / period (source is a snapshot; engine uses EBIT = operating profit - depreciation).
+M&M,Consumer Discretionary,0,2024,11.54,26.98,-15.44,17.5,0.66,DIVERGES_FROM_SOURCE,Engine 11.5% vs source 27.0%: different definition / period (source is a snapshot; engine uses EBIT = operating profit - depreciation).
+NESTLEIND,Consumer Staples,0,2024,143.15,185.43,-42.28,25.51,5.61,DIVERGES_FROM_SOURCE,Engine 143.1% vs source 185.4%: different definition / period (source is a snapshot; engine uses EBIT = operating profit - depreciation).
+AXISBANK,Financials,1,2024,2.52,7.06,-4.54,3.48,0.72,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+BAJAJFINSV,Financials,1,2024,11.45,21.14,-9.69,3.48,3.29,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+BAJAJHLDNG,Financials,1,2024,2.81,13.1,-10.29,3.48,0.81,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+BAJFINANCE,Financials,1,2024,4.17,11.9,-7.73,3.48,1.2,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+BANKBARODA,Financials,1,2024,2.71,6.33,-3.62,3.48,0.78,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+CANBK,Financials,1,2024,3.09,6.63,-3.54,3.48,0.89,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+CHOLAFIN,Financials,1,2024,3.37,10.4,-7.03,3.48,0.97,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+HDFCBANK,Financials,1,2024,4.8,7.67,-2.87,3.48,1.38,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+HDFCLIFE,Financials,1,2024,2.89,6.61,-3.72,3.48,0.83,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+ICICIBANK,Financials,1,2024,5.12,7.6,-2.48,3.48,1.47,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+ICICIGI,Financials,1,2024,19.96,22.5,-2.54,3.48,5.73,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+ICICIPRULI,Financials,1,2024,-15.91,8.75,-24.66,3.48,-4.57,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+INDUSINDBK,Financials,1,2024,3.48,7.93,-4.45,3.48,1.0,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+IRFC,Financials,1,2024,5.75,5.73,0.02,3.48,1.65,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+JIOFIN,Financials,1,2024,1.1,2.16,-1.06,3.48,0.32,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+KOTAKBANK,Financials,1,2024,7.11,7.86,-0.75,3.48,2.04,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+LICI,Financials,1,2024,39.05,63.79,-24.74,3.48,11.22,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+PFC,Financials,1,2024,3.48,9.96,-6.48,3.48,1.0,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+PNB,Financials,1,2024,,1.63,,3.48,,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+RECLTD,Financials,1,2024,9.29,10.0,-0.71,3.48,2.67,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+SBILIFE,Financials,1,2024,1.14,13.2,-12.06,3.48,0.33,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+SBIN,Financials,1,2024,,6.16,,3.48,,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+SHRIRAMFIN,Financials,1,2024,4.06,11.3,-7.24,3.48,1.17,FINANCIAL_NOT_MEANINGFUL,Bank / NBFC / insurer: ROCE (EBIT / equity + borrowings) is not meaningful; compare ROE and margins; ratio vs financial-sector median shown for information only.
+TVSMOTOR,Consumer Discretionary,0,2024,13.8,,,17.5,0.79,NO_SOURCE_VALUE,companies.xlsx has no roce_percentage.
+ABB,Healthcare,0,2024,36.54,46.0,-9.46,19.22,1.9,OK,
+ADANIENSOL,Energy,0,2024,7.92,9.0,-1.08,9.84,0.8,OK,
+ADANIENT,Industrials,0,2024,7.98,11.6,-3.62,10.64,0.75,OK,
+ADANIPORTS,Industrials,0,2024,11.44,12.9,-1.46,10.64,1.08,OK,
+AMBUJACEM,Materials,0,2024,11.33,12.8,-1.47,12.06,0.94,OK,
+APOLLOHOSP,Healthcare,0,2024,13.91,17.2,-3.29,19.22,0.72,OK,
+ASIANPAINT,Materials,0,2024,31.75,41.75,-10.0,12.06,2.63,OK,
+ATGL,Energy,0,2024,18.42,21.2,-2.78,9.84,1.87,OK,
+BAJAJ-AUTO,Consumer Discretionary,0,2024,27.21,33.5,-6.29,17.5,1.56,OK,
+BHARTIARTL,Communication Services,0,2024,13.0,13.1,-0.1,7.5,1.73,OK,
+BHEL,Industrials,0,2024,1.39,3.28,-1.89,10.64,0.13,OK,
+BOSCHLTD,Consumer Discretionary,0,2024,13.76,20.6,-6.84,17.5,0.79,OK,
+BPCL,Energy,0,2024,28.65,32.1,-3.45,9.84,2.91,OK,
+BRITANNIA,Consumer Staples,0,2024,47.74,48.9,-1.16,25.51,1.87,OK,
+CIPLA,Healthcare,0,2024,19.22,22.8,-3.58,19.22,1.0,OK,
+DABUR,Consumer Staples,0,2024,17.82,22.3,-4.48,25.51,0.7,OK,
+DIVISLAB,Healthcare,0,2024,13.5,16.5,-3.0,19.22,0.7,OK,
+DLF,Real Estate,0,2024,4.46,5.74,-1.28,7.12,0.63,OK,
+DMART,Consumer Discretionary,0,2024,17.5,19.4,-1.9,17.5,1.0,OK,
+DRREDDY,Healthcare,0,2024,21.36,26.5,-5.14,19.22,1.11,OK,
+GAIL,Energy,0,2024,10.77,14.7,-3.93,9.84,1.09,OK,
+GODREJCP,Consumer Staples,0,2024,17.17,26.49,-9.32,25.51,0.67,OK,
+GRASIM,Industrials,0,2024,9.83,9.3,0.53,10.64,0.92,OK,
+HAVELLS,Industrials,0,2024,19.91,24.4,-4.49,10.64,1.87,OK,
+HCLTECH,Information Technology,0,2024,27.05,29.6,-2.55,27.05,1.0,OK,
+HEROMOTOCO,Consumer Discretionary,0,2024,24.46,29.1,-4.64,17.5,1.4,OK,
+HINDALCO,Materials,0,2024,10.06,11.3,-1.24,12.06,0.83,OK,
+HINDUNILVR,Consumer Staples,0,2024,25.51,27.2,-1.69,25.51,1.0,OK,
+INFY,Information Technology,0,2024,32.91,40.0,-7.09,27.05,1.22,OK,
+IOC,Energy,0,2024,18.92,21.31,-2.39,9.84,1.92,OK,
+ITC,Consumer Staples,0,2024,32.64,34.76,-2.12,25.51,1.28,OK,
+JINDALSTEL,Materials,0,2024,12.14,13.2,-1.06,12.06,1.01,OK,
+JSWENERGY,Energy,0,2024,7.15,8.59,-1.44,9.84,0.73,OK,
+JSWSTEEL,Materials,0,2024,12.06,13.36,-1.3,12.06,1.0,OK,
+LODHA,Real Estate,0,2024,9.78,11.1,-1.32,7.12,1.37,OK,
+LTIM,Information Technology,0,2024,25.21,34.1,-8.89,27.05,0.93,OK,
+MARUTI,Consumer Discretionary,0,2024,15.59,23.67,-8.08,17.5,0.89,OK,
+MOTHERSON,Consumer Discretionary,0,2024,11.96,13.7,-1.74,17.5,0.68,OK,
+NAUKRI,Communication Services,0,2024,2.0,3.65,-1.65,7.5,0.27,OK,
+NHPC,Energy,0,2024,5.08,7.67,-2.59,9.84,0.52,OK,
+NTPC,Energy,0,2024,8.86,10.58,-1.72,9.84,0.9,OK,
+ONGC,Energy,0,2024,15.11,19.71,-4.6,9.84,1.53,OK,
+PIDILITIND,Materials,0,2024,26.93,29.7,-2.77,12.06,2.23,OK,
+POWERGRID,Energy,0,2024,12.69,13.2,-0.51,9.84,1.29,OK,
+RELIANCE,Energy,0,2024,8.92,9.61,-0.69,9.84,0.91,OK,
+SHREECEM,Materials,0,2024,11.72,14.8,-3.08,12.06,0.97,OK,
+SIEMENS,Industrials,0,2024,17.74,25.6,-7.86,10.64,1.67,OK,
+SUNPHARMA,Healthcare,0,2024,15.63,17.3,-1.67,19.22,0.81,OK,
+TATACONSUM,Consumer Staples,0,2024,9.76,10.6,-0.84,25.51,0.38,OK,
+TATAMOTORS,Consumer Discretionary,0,2024,16.79,20.1,-3.31,17.5,0.96,OK,
+TATAPOWER,Energy,0,2024,8.08,11.1,-3.02,9.84,0.82,OK,
+TATASTEEL,Materials,0,2024,6.9,7.02,-0.12,12.06,0.57,OK,
+TCS,Information Technology,0,2024,60.21,64.3,-4.09,27.05,2.23,OK,
+TECHM,Information Technology,0,2024,9.21,11.9,-2.69,27.05,0.34,OK,
+TITAN,Consumer Discretionary,0,2024,18.89,22.7,-3.81,17.5,1.08,OK,
+TORNTPHARM,Healthcare,0,2024,23.53,23.2,0.33,19.22,1.22,OK,
+TRENT,Consumer Discretionary,0,2024,22.33,23.8,-1.47,17.5,1.28,OK,

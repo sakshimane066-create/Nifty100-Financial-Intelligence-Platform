@@ -1,0 +1,7 @@
+company_id,metric,value,z_score,sector,sector_mean,sector_std
+PNB,ROE,61.32,3.25,Financials,19.01,13.02
+LICI,ROCE,39.05,3.38,Financials,5.78,9.84
+BAJAJHLDNG,Net margin,432.73,4.5,Financials,38.24,87.71
+ADANIGREEN,D/E,6.6,3.14,Energy,1.46,1.63
+BAJAJHLDNG,Interest coverage,3764.5,3.59,Financials,333.06,956.17
+ADANIGREEN,FCF conversion,-182.39,-3.09,Energy,18.26,65.0

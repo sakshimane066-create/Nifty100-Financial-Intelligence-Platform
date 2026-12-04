@@ -1,0 +1,458 @@
+company_id,from_fy,to_fy,from_pattern,to_pattern,is_latest_transition,company_name
+ABB,2014,2015,Cash Accumulator,Distress Signal,0,Abbott India Ltd
+ABB,2015,2016,Distress Signal,Reinvestor,0,Abbott India Ltd
+ABB,2017,2018,Reinvestor,Growth Investor,0,Abbott India Ltd
+ABB,2020,2021,Growth Investor,Shareholder Returns,0,Abbott India Ltd
+ABB,2022,2023,Shareholder Returns,Growth Investor,0,Abbott India Ltd
+ABB,2023,2024,Growth Investor,Shareholder Returns,1,Abbott India Ltd
+ADANIENSOL,2014,2015,Cash Accumulator,Distress Signal,0,Adani Energy Solutions Ltd
+ADANIENSOL,2015,2016,Distress Signal,Reinvestor,0,Adani Energy Solutions Ltd
+ADANIENSOL,2017,2018,Reinvestor,Growth Investor,0,Adani Energy Solutions Ltd
+ADANIENSOL,2020,2021,Growth Investor,Reinvestor,0,Adani Energy Solutions Ltd
+ADANIENSOL,2022,2023,Reinvestor,Growth Investor,0,Adani Energy Solutions Ltd
+ADANIENSOL,2023,2024,Growth Investor,Reinvestor,1,Adani Energy Solutions Ltd
+ADANIENT,2013,2014,Growth Investor,Reinvestor,0,Adani Enterprises Ltd
+ADANIENT,2014,2015,Reinvestor,Growth Investor,0,Adani Enterprises Ltd
+ADANIENT,2015,2016,Growth Investor,Reinvestor,0,Adani Enterprises Ltd
+ADANIENT,2016,2017,Reinvestor,Growth Investor,0,Adani Enterprises Ltd
+ADANIENT,2018,2019,Growth Investor,Harvester,0,Adani Enterprises Ltd
+ADANIENT,2019,2020,Harvester,Reinvestor,0,Adani Enterprises Ltd
+ADANIENT,2020,2021,Reinvestor,Growth Investor,0,Adani Enterprises Ltd
+ADANIENT,2022,2023,Growth Investor,Reinvestor,0,Adani Enterprises Ltd
+ADANIENT,2023,2024,Reinvestor,Growth Investor,1,Adani Enterprises Ltd
+ADANIGREEN,2022,2023,Growth Investor,Reinvestor,0,Adani Green Energy Ltd
+ADANIGREEN,2023,2024,Reinvestor,Growth Investor,1,Adani Green Energy Ltd
+ADANIPORTS,2014,2015,Growth Investor,Reinvestor,0,Adani Ports & Special Economic Zone Ltd
+ADANIPORTS,2015,2016,Reinvestor,Growth Investor,0,Adani Ports & Special Economic Zone Ltd
+ADANIPORTS,2016,2017,Growth Investor,Reinvestor,0,Adani Ports & Special Economic Zone Ltd
+ADANIPORTS,2018,2019,Reinvestor,Growth Investor,0,Adani Ports & Special Economic Zone Ltd
+ADANIPORTS,2019,2020,Growth Investor,Reinvestor,0,Adani Ports & Special Economic Zone Ltd
+ADANIPORTS,2020,2021,Reinvestor,Growth Investor,0,Adani Ports & Special Economic Zone Ltd
+ADANIPORTS,2021,2022,Growth Investor,Reinvestor,0,Adani Ports & Special Economic Zone Ltd
+ADANIPOWER,2014,2015,Growth Investor,Reinvestor,0,Adani Power Ltd
+ADANIPOWER,2021,2022,Reinvestor,Harvester,0,Adani Power Ltd
+AMBUJACEM,2017,2018,Shareholder Returns,Reinvestor,0,Ambuja Cements Ltd
+AMBUJACEM,2019,2020,Reinvestor,Shareholder Returns,0,Ambuja Cements Ltd
+APOLLOHOSP,2013,2014,Growth Investor,Reinvestor,0,Apollo Hospitals Chain of Indian private hospitals
+APOLLOHOSP,2014,2015,Reinvestor,Growth Investor,0,Apollo Hospitals Chain of Indian private hospitals
+APOLLOHOSP,2017,2018,Growth Investor,Shareholder Returns,0,Apollo Hospitals Chain of Indian private hospitals
+APOLLOHOSP,2018,2019,Shareholder Returns,Reinvestor,0,Apollo Hospitals Chain of Indian private hospitals
+ATGL,2018,2019,Growth Investor,Harvester,0,Adani Total Gas Ltd
+ATGL,2019,2020,Harvester,Reinvestor,0,Adani Total Gas Ltd
+ATGL,2020,2021,Reinvestor,Growth Investor,0,Adani Total Gas Ltd
+ATGL,2023,2024,Growth Investor,Reinvestor,1,Adani Total Gas Ltd
+AXISBANK,2014,2015,Growth Investor,Lending Growth (Financials),0,Axis Bank Ltd
+AXISBANK,2016,2017,Lending Growth (Financials),Reinvestor,0,Axis Bank Ltd
+AXISBANK,2017,2018,Reinvestor,Lending Growth (Financials),0,Axis Bank Ltd
+AXISBANK,2018,2019,Lending Growth (Financials),Growth Investor,0,Axis Bank Ltd
+AXISBANK,2023,2024,Growth Investor,Lending Growth (Financials),1,Axis Bank Ltd
+BAJAJ-AUTO,2015,2016,Shareholder Returns,Reinvestor,0,Bajaj Auto Ltd
+BAJAJ-AUTO,2017,2018,Reinvestor,Shareholder Returns,0,Bajaj Auto Ltd
+BAJAJ-AUTO,2018,2019,Shareholder Returns,Reinvestor,0,Bajaj Auto Ltd
+BAJAJ-AUTO,2019,2020,Reinvestor,Harvester,0,Bajaj Auto Ltd
+BAJAJ-AUTO,2020,2021,Harvester,Shareholder Returns,0,Bajaj Auto Ltd
+BAJAJ-AUTO,2021,2022,Shareholder Returns,Harvester,0,Bajaj Auto Ltd
+BAJAJ-AUTO,2023,2024,Harvester,Reinvestor,1,Bajaj Auto Ltd
+BAJAJFINSV,2020,2021,Lending Growth (Financials),Growth Investor,0,Bajaj Finserv Ltd
+BAJAJFINSV,2021,2022,Growth Investor,Lending Growth (Financials),0,Bajaj Finserv Ltd
+BAJAJHLDNG,2015,2016,Reinvestor,Harvester,0,Bajaj Holdings & Investment Ltd
+BAJAJHLDNG,2016,2017,Harvester,Lending Growth (Financials),0,Bajaj Holdings & Investment Ltd
+BAJAJHLDNG,2017,2018,Lending Growth (Financials),Reinvestor,0,Bajaj Holdings & Investment Ltd
+BANKBARODA,2013,2014,Reinvestor,Growth Investor,0,Bank of Baroda
+BANKBARODA,2014,2015,Growth Investor,Reinvestor,0,Bank of Baroda
+BANKBARODA,2015,2016,Reinvestor,Lending Growth (Financials),0,Bank of Baroda
+BANKBARODA,2016,2017,Lending Growth (Financials),Reinvestor,0,Bank of Baroda
+BANKBARODA,2017,2018,Reinvestor,Lending Growth (Financials),0,Bank of Baroda
+BANKBARODA,2019,2020,Lending Growth (Financials),Growth Investor,0,Bank of Baroda
+BANKBARODA,2020,2021,Growth Investor,Lending Growth (Financials),0,Bank of Baroda
+BANKBARODA,2021,2022,Lending Growth (Financials),Reinvestor,0,Bank of Baroda
+BANKBARODA,2022,2023,Reinvestor,Lending Growth (Financials),0,Bank of Baroda
+BEL,2014,2015,Asset Liquidation,Reinvestor,0,Bharat Electronics Ltd
+BEL,2016,2017,Reinvestor,Asset Liquidation,0,Bharat Electronics Ltd
+BEL,2017,2018,Asset Liquidation,Cash Burn,0,Bharat Electronics Ltd
+BEL,2018,2019,Cash Burn,Shareholder Returns,0,Bharat Electronics Ltd
+BEL,2019,2020,Shareholder Returns,Reinvestor,0,Bharat Electronics Ltd
+BEL,2020,2021,Reinvestor,Shareholder Returns,0,Bharat Electronics Ltd
+BEL,2022,2023,Shareholder Returns,Harvester,0,Bharat Electronics Ltd
+BEL,2023,2024,Harvester,Shareholder Returns,1,Bharat Electronics Ltd
+BHARTIARTL,2013,2014,Reinvestor,Growth Investor,0,Bharti Airtel Ltd
+BHARTIARTL,2014,2015,Growth Investor,Reinvestor,0,Bharti Airtel Ltd
+BHARTIARTL,2017,2018,Reinvestor,Growth Investor,0,Bharti Airtel Ltd
+BHARTIARTL,2020,2021,Growth Investor,Reinvestor,0,Bharti Airtel Ltd
+BHARTIARTL,2023,2024,Reinvestor,Shareholder Returns,1,Bharti Airtel Ltd
+BHEL,2014,2015,Growth Investor,Harvester,0,Bharat Heavy Electricals Limited
+BHEL,2016,2017,Harvester,Shareholder Returns,0,Bharat Heavy Electricals Limited
+BHEL,2017,2018,Shareholder Returns,Harvester,0,Bharat Heavy Electricals Limited
+BHEL,2018,2019,Harvester,Asset Liquidation,0,Bharat Heavy Electricals Limited
+BHEL,2019,2020,Asset Liquidation,Distress Signal,0,Bharat Heavy Electricals Limited
+BHEL,2020,2021,Distress Signal,Reinvestor,0,Bharat Heavy Electricals Limited
+BHEL,2022,2023,Reinvestor,Distress Signal,0,Bharat Heavy Electricals Limited
+BOSCHLTD,2016,2017,Reinvestor,Harvester,0,Bosch Ltd
+BOSCHLTD,2017,2018,Harvester,Reinvestor,0,Bosch Ltd
+BOSCHLTD,2018,2019,Reinvestor,Harvester,0,Bosch Ltd
+BOSCHLTD,2019,2020,Harvester,Shareholder Returns,0,Bosch Ltd
+BOSCHLTD,2022,2023,Shareholder Returns,Harvester,0,Bosch Ltd
+BPCL,2013,2014,Shareholder Returns,Reinvestor,0,Bharat Petroleum Corporation Ltd
+BPCL,2016,2017,Reinvestor,Growth Investor,0,Bharat Petroleum Corporation Ltd
+BPCL,2017,2018,Growth Investor,Shareholder Returns,0,Bharat Petroleum Corporation Ltd
+BPCL,2018,2019,Shareholder Returns,Growth Investor,0,Bharat Petroleum Corporation Ltd
+BPCL,2020,2021,Growth Investor,Shareholder Returns,0,Bharat Petroleum Corporation Ltd
+BPCL,2021,2022,Shareholder Returns,Reinvestor,0,Bharat Petroleum Corporation Ltd
+BPCL,2022,2023,Reinvestor,Shareholder Returns,0,Bharat Petroleum Corporation Ltd
+BPCL,2023,2024,Shareholder Returns,Reinvestor,1,Bharat Petroleum Corporation Ltd
+BRITANNIA,2013,2014,Harvester,Reinvestor,0,Britannia Industries Ltd
+BRITANNIA,2019,2020,Reinvestor,Growth Investor,0,Britannia Industries Ltd
+BRITANNIA,2020,2021,Growth Investor,Harvester,0,Britannia Industries Ltd
+BRITANNIA,2022,2023,Harvester,Shareholder Returns,0,Britannia Industries Ltd
+BRITANNIA,2023,2024,Shareholder Returns,Harvester,1,Britannia Industries Ltd
+CANBK,2016,2017,Reinvestor,Growth Investor,0,Canara Bank
+CANBK,2017,2018,Growth Investor,Lending Growth (Financials),0,Canara Bank
+CANBK,2018,2019,Lending Growth (Financials),Reinvestor,0,Canara Bank
+CANBK,2019,2020,Reinvestor,Lending Growth (Financials),0,Canara Bank
+CANBK,2020,2021,Lending Growth (Financials),Growth Investor,0,Canara Bank
+CANBK,2022,2023,Growth Investor,Lending Growth (Financials),0,Canara Bank
+CANBK,2023,2024,Lending Growth (Financials),Reinvestor,1,Canara Bank
+CIPLA,2013,2014,Growth Investor,Reinvestor,0,Cipla Ltd
+CIPLA,2014,2015,Reinvestor,Growth Investor,0,Cipla Ltd
+CIPLA,2016,2017,Growth Investor,Reinvestor,0,Cipla Ltd
+CIPLA,2019,2020,Reinvestor,Harvester,0,Cipla Ltd
+CIPLA,2020,2021,Harvester,Reinvestor,0,Cipla Ltd
+COALINDIA,2013,2014,Shareholder Returns,Harvester,0,Coal India Ltd
+COALINDIA,2017,2018,Harvester,Shareholder Returns,0,Coal India Ltd
+COALINDIA,2019,2020,Shareholder Returns,Harvester,0,Coal India Ltd
+COALINDIA,2021,2022,Harvester,Shareholder Returns,0,Coal India Ltd
+DABUR,2017,2018,Reinvestor,Shareholder Returns,0,Dabur India Ltd
+DABUR,2018,2019,Shareholder Returns,Harvester,0,Dabur India Ltd
+DABUR,2019,2020,Harvester,Reinvestor,0,Dabur India Ltd
+DABUR,2020,2021,Reinvestor,Shareholder Returns,0,Dabur India Ltd
+DIVISLAB,2016,2017,Reinvestor,Growth Investor,0,Divis Laboratories Ltd
+DIVISLAB,2017,2018,Growth Investor,Reinvestor,0,Divis Laboratories Ltd
+DIVISLAB,2020,2021,Reinvestor,Harvester,0,Divis Laboratories Ltd
+DIVISLAB,2021,2022,Harvester,Reinvestor,0,Divis Laboratories Ltd
+DIVISLAB,2022,2023,Reinvestor,Shareholder Returns,0,Divis Laboratories Ltd
+DLF,2015,2016,Harvester,Shareholder Returns,0,DLF Ltd
+DLF,2016,2017,Shareholder Returns,Distress Signal,0,DLF Ltd
+DLF,2017,2018,Distress Signal,Reinvestor,0,DLF Ltd
+DLF,2018,2019,Reinvestor,Cash Accumulator,0,DLF Ltd
+DLF,2019,2020,Cash Accumulator,Harvester,0,DLF Ltd
+DLF,2022,2023,Harvester,Shareholder Returns,0,DLF Ltd
+DLF,2023,2024,Shareholder Returns,Growth Investor,1,DLF Ltd
+DMART,2017,2018,Growth Investor,Harvester,0,Avenue Supermarts Ltd
+DMART,2018,2019,Harvester,Growth Investor,0,Avenue Supermarts Ltd
+DMART,2020,2021,Growth Investor,Reinvestor,0,Avenue Supermarts Ltd
+EICHERMOT,2016,2017,Reinvestor,Growth Investor,0,Eicher Motors Ltd
+EICHERMOT,2017,2018,Growth Investor,Reinvestor,0,Eicher Motors Ltd
+GAIL,2013,2014,Growth Investor,Reinvestor,0,GAIL (India) Ltd
+GAIL,2016,2017,Reinvestor,Shareholder Returns,0,GAIL (India) Ltd
+GAIL,2018,2019,Shareholder Returns,Reinvestor,0,GAIL (India) Ltd
+GAIL,2019,2020,Reinvestor,Growth Investor,0,GAIL (India) Ltd
+GAIL,2020,2021,Growth Investor,Reinvestor,0,GAIL (India) Ltd
+GAIL,2022,2023,Reinvestor,Growth Investor,0,GAIL (India) Ltd
+GAIL,2023,2024,Growth Investor,Reinvestor,1,GAIL (India) Ltd
+GODREJCP,2013,2014,Growth Investor,Reinvestor,0,Godrej Consumer Products Ltd
+GODREJCP,2016,2017,Reinvestor,Growth Investor,0,Godrej Consumer Products Ltd
+GODREJCP,2017,2018,Growth Investor,Shareholder Returns,0,Godrej Consumer Products Ltd
+GODREJCP,2018,2019,Shareholder Returns,Harvester,0,Godrej Consumer Products Ltd
+GODREJCP,2019,2020,Harvester,Shareholder Returns,0,Godrej Consumer Products Ltd
+GODREJCP,2020,2021,Shareholder Returns,Reinvestor,0,Godrej Consumer Products Ltd
+GODREJCP,2023,2024,Reinvestor,Growth Investor,1,Godrej Consumer Products Ltd
+GRASIM,2013,2014,Growth Investor,Reinvestor,0,Grasim Industries Ltd
+GRASIM,2017,2018,Reinvestor,Distress Signal,0,Grasim Industries Ltd
+GRASIM,2019,2020,Distress Signal,Reinvestor,0,Grasim Industries Ltd
+GRASIM,2022,2023,Reinvestor,Distress Signal,0,Grasim Industries Ltd
+HAL,2016,2017,Unknown,Asset Liquidation,0,Hindustan Aeronautics Ltd
+HAL,2018,2019,Asset Liquidation,Distress Signal,0,Hindustan Aeronautics Ltd
+HAL,2019,2020,Distress Signal,Growth Investor,0,Hindustan Aeronautics Ltd
+HAL,2020,2021,Growth Investor,Reinvestor,0,Hindustan Aeronautics Ltd
+HAVELLS,2013,2014,Reinvestor,Shareholder Returns,0,Havells India Ltd
+HAVELLS,2015,2016,Shareholder Returns,Reinvestor,0,Havells India Ltd
+HAVELLS,2016,2017,Reinvestor,Shareholder Returns,0,Havells India Ltd
+HAVELLS,2017,2018,Shareholder Returns,Reinvestor,0,Havells India Ltd
+HAVELLS,2018,2019,Reinvestor,Harvester,0,Havells India Ltd
+HAVELLS,2019,2020,Harvester,Reinvestor,0,Havells India Ltd
+HAVELLS,2020,2021,Reinvestor,Growth Investor,0,Havells India Ltd
+HAVELLS,2021,2022,Growth Investor,Reinvestor,0,Havells India Ltd
+HAVELLS,2022,2023,Reinvestor,Harvester,0,Havells India Ltd
+HAVELLS,2023,2024,Harvester,Shareholder Returns,1,Havells India Ltd
+HCLTECH,2014,2015,Reinvestor,Shareholder Returns,0,HCL Technologies Ltd
+HCLTECH,2017,2018,Shareholder Returns,Reinvestor,0,HCL Technologies Ltd
+HCLTECH,2021,2022,Reinvestor,Harvester,0,HCL Technologies Ltd
+HCLTECH,2022,2023,Harvester,Shareholder Returns,0,HCL Technologies Ltd
+HDFCBANK,2013,2014,Lending Growth (Financials),Growth Investor,0,HDFC Bank Ltd
+HDFCBANK,2014,2015,Growth Investor,Lending Growth (Financials),0,HDFC Bank Ltd
+HDFCBANK,2016,2017,Lending Growth (Financials),Reinvestor,0,HDFC Bank Ltd
+HDFCBANK,2017,2018,Reinvestor,Growth Investor,0,HDFC Bank Ltd
+HDFCBANK,2018,2019,Growth Investor,Lending Growth (Financials),0,HDFC Bank Ltd
+HDFCBANK,2020,2021,Lending Growth (Financials),Reinvestor,0,HDFC Bank Ltd
+HDFCBANK,2021,2022,Reinvestor,Lending Growth (Financials),0,HDFC Bank Ltd
+HDFCBANK,2022,2023,Lending Growth (Financials),Growth Investor,0,HDFC Bank Ltd
+HDFCBANK,2023,2024,Growth Investor,Harvester,1,HDFC Bank Ltd
+HDFCLIFE,2014,2015,Unknown,Reinvestor,0,HDFC Life Insurance Company Ltd
+HDFCLIFE,2019,2020,Reinvestor,Growth Investor,0,HDFC Life Insurance Company Ltd
+HDFCLIFE,2021,2022,Growth Investor,Reinvestor,0,HDFC Life Insurance Company Ltd
+HDFCLIFE,2022,2023,Reinvestor,Growth Investor,0,HDFC Life Insurance Company Ltd
+HDFCLIFE,2023,2024,Growth Investor,Reinvestor,1,HDFC Life Insurance Company Ltd
+HEROMOTOCO,2014,2015,Shareholder Returns,Harvester,0,Hero MotoCorp Ltd
+HEROMOTOCO,2015,2016,Harvester,Shareholder Returns,0,Hero MotoCorp Ltd
+HEROMOTOCO,2018,2019,Shareholder Returns,Harvester,0,Hero MotoCorp Ltd
+HEROMOTOCO,2019,2020,Harvester,Shareholder Returns,0,Hero MotoCorp Ltd
+HINDALCO,2014,2015,Growth Investor,Reinvestor,0,Hindalco Industries Ltd
+HINDALCO,2017,2018,Reinvestor,Harvester,0,Hindalco Industries Ltd
+HINDALCO,2018,2019,Harvester,Reinvestor,0,Hindalco Industries Ltd
+HINDALCO,2019,2020,Reinvestor,Growth Investor,0,Hindalco Industries Ltd
+HINDALCO,2020,2021,Growth Investor,Reinvestor,0,Hindalco Industries Ltd
+HINDUNILVR,2013,2014,Harvester,Shareholder Returns,0,Hindustan Unilever Ltd
+HINDUNILVR,2014,2015,Shareholder Returns,Harvester,0,Hindustan Unilever Ltd
+HINDUNILVR,2015,2016,Harvester,Shareholder Returns,0,Hindustan Unilever Ltd
+HINDUNILVR,2019,2020,Shareholder Returns,Harvester,0,Hindustan Unilever Ltd
+HINDUNILVR,2020,2021,Harvester,Shareholder Returns,0,Hindustan Unilever Ltd
+ICICIBANK,2014,2015,Growth Investor,Lending Growth (Financials),0,ICICI Bank Ltd
+ICICIBANK,2015,2016,Lending Growth (Financials),Growth Investor,0,ICICI Bank Ltd
+ICICIBANK,2016,2017,Growth Investor,Reinvestor,0,ICICI Bank Ltd
+ICICIBANK,2017,2018,Reinvestor,Growth Investor,0,ICICI Bank Ltd
+ICICIBANK,2018,2019,Growth Investor,Reinvestor,0,ICICI Bank Ltd
+ICICIBANK,2019,2020,Reinvestor,Growth Investor,0,ICICI Bank Ltd
+ICICIBANK,2020,2021,Growth Investor,Reinvestor,0,ICICI Bank Ltd
+ICICIBANK,2021,2022,Reinvestor,Growth Investor,0,ICICI Bank Ltd
+ICICIBANK,2022,2023,Growth Investor,Lending Growth (Financials),0,ICICI Bank Ltd
+ICICIBANK,2023,2024,Lending Growth (Financials),Growth Investor,1,ICICI Bank Ltd
+ICICIGI,2014,2015,Growth Investor,Lending Growth (Financials),0,ICICI Lombard General Insurance Company Ltd
+ICICIGI,2015,2016,Lending Growth (Financials),Reinvestor,0,ICICI Lombard General Insurance Company Ltd
+ICICIGI,2016,2017,Reinvestor,Growth Investor,0,ICICI Lombard General Insurance Company Ltd
+ICICIGI,2017,2018,Growth Investor,Reinvestor,0,ICICI Lombard General Insurance Company Ltd
+ICICIGI,2021,2022,Reinvestor,Harvester,0,ICICI Lombard General Insurance Company Ltd
+ICICIGI,2022,2023,Harvester,Reinvestor,0,ICICI Lombard General Insurance Company Ltd
+ICICIPRULI,2014,2015,Lending Growth (Financials),Shareholder Returns,0,ICICI Prudential Life Insurance Company Ltd
+ICICIPRULI,2015,2016,Shareholder Returns,Harvester,0,ICICI Prudential Life Insurance Company Ltd
+ICICIPRULI,2016,2017,Harvester,Shareholder Returns,0,ICICI Prudential Life Insurance Company Ltd
+ICICIPRULI,2019,2020,Shareholder Returns,Reinvestor,0,ICICI Prudential Life Insurance Company Ltd
+ICICIPRULI,2020,2021,Reinvestor,Growth Investor,0,ICICI Prudential Life Insurance Company Ltd
+ICICIPRULI,2021,2022,Growth Investor,Reinvestor,0,ICICI Prudential Life Insurance Company Ltd
+ICICIPRULI,2023,2024,Reinvestor,Lending Growth (Financials),1,ICICI Prudential Life Insurance Company Ltd
+INDIGO,2014,2015,Growth Investor,Shareholder Returns,0,Interglobe Aviation Ltd
+INDIGO,2015,2016,Shareholder Returns,Reinvestor,0,Interglobe Aviation Ltd
+INDIGO,2016,2017,Reinvestor,Shareholder Returns,0,Interglobe Aviation Ltd
+INDIGO,2017,2018,Shareholder Returns,Growth Investor,0,Interglobe Aviation Ltd
+INDIGO,2018,2019,Growth Investor,Shareholder Returns,0,Interglobe Aviation Ltd
+INDIGO,2019,2020,Shareholder Returns,Reinvestor,0,Interglobe Aviation Ltd
+INDIGO,2020,2021,Reinvestor,Asset Liquidation,0,Interglobe Aviation Ltd
+INDIGO,2021,2022,Asset Liquidation,Harvester,0,Interglobe Aviation Ltd
+INDIGO,2022,2023,Harvester,Reinvestor,0,Interglobe Aviation Ltd
+INDUSINDBK,2016,2017,Lending Growth (Financials),Reinvestor,0,IndusInd Bank Ltd
+INDUSINDBK,2017,2018,Reinvestor,Lending Growth (Financials),0,IndusInd Bank Ltd
+INDUSINDBK,2020,2021,Lending Growth (Financials),Reinvestor,0,IndusInd Bank Ltd
+INDUSINDBK,2022,2023,Reinvestor,Lending Growth (Financials),0,IndusInd Bank Ltd
+INFY,2014,2015,Reinvestor,Harvester,0,Infosys Ltd
+INFY,2015,2016,Harvester,Shareholder Returns,0,Infosys Ltd
+INFY,2017,2018,Shareholder Returns,Harvester,0,Infosys Ltd
+INFY,2018,2019,Harvester,Shareholder Returns,0,Infosys Ltd
+INFY,2023,2024,Shareholder Returns,Reinvestor,1,Infosys Ltd
+IOC,2013,2014,Growth Investor,Reinvestor,0,Indian Oil Corporation
+IOC,2016,2017,Reinvestor,Shareholder Returns,0,Indian Oil Corporation
+IOC,2018,2019,Shareholder Returns,Growth Investor,0,Indian Oil Corporation
+IOC,2020,2021,Growth Investor,Shareholder Returns,0,Indian Oil Corporation
+IRCTC,2015,2016,Reinvestor,Harvester,0,Indian Railway Catering & Tourism Corporation Ltd
+IRCTC,2018,2019,Harvester,Shareholder Returns,0,Indian Railway Catering & Tourism Corporation Ltd
+IRCTC,2019,2020,Shareholder Returns,Harvester,0,Indian Railway Catering & Tourism Corporation Ltd
+IRCTC,2020,2021,Harvester,Shareholder Returns,0,Indian Railway Catering & Tourism Corporation Ltd
+IRFC,2015,2016,Unknown,Lending Growth (Financials),0,Indian Railway Finance Corporation Ltd
+IRFC,2023,2024,Lending Growth (Financials),Reinvestor,1,Indian Railway Finance Corporation Ltd
+ITC,2020,2021,Shareholder Returns,Harvester,0,ITC Ltd
+ITC,2021,2022,Harvester,Shareholder Returns,0,ITC Ltd
+ITC,2023,2024,Shareholder Returns,Harvester,1,ITC Ltd
+JINDALSTEL,2015,2016,Growth Investor,Reinvestor,0,Jindal Steel & Power Ltd
+JINDALSTEL,2023,2024,Reinvestor,Growth Investor,1,Jindal Steel & Power Ltd
+JIOFIN,2023,2024,Reinvestor,Lending Growth (Financials),1,Jio Financial Services Ltd
+JSWENERGY,2013,2014,Reinvestor,Shareholder Returns,0,JSW Energy Ltd
+JSWENERGY,2014,2015,Shareholder Returns,Reinvestor,0,JSW Energy Ltd
+JSWENERGY,2019,2020,Reinvestor,Harvester,0,JSW Energy Ltd
+JSWENERGY,2020,2021,Harvester,Shareholder Returns,0,JSW Energy Ltd
+JSWENERGY,2021,2022,Shareholder Returns,Reinvestor,0,JSW Energy Ltd
+JSWENERGY,2022,2023,Reinvestor,Growth Investor,0,JSW Energy Ltd
+JSWSTEEL,2013,2014,Reinvestor,Growth Investor,0,JSW Steel Ltd
+JSWSTEEL,2014,2015,Growth Investor,Reinvestor,0,JSW Steel Ltd
+JSWSTEEL,2018,2019,Reinvestor,Growth Investor,0,JSW Steel Ltd
+JSWSTEEL,2020,2021,Growth Investor,Reinvestor,0,JSW Steel Ltd
+KOTAKBANK,2013,2014,Growth Investor,Reinvestor,0,Kotak Mahindra Bank Ltd
+KOTAKBANK,2014,2015,Reinvestor,Growth Investor,0,Kotak Mahindra Bank Ltd
+KOTAKBANK,2017,2018,Growth Investor,Lending Growth (Financials),0,Kotak Mahindra Bank Ltd
+KOTAKBANK,2018,2019,Lending Growth (Financials),Growth Investor,0,Kotak Mahindra Bank Ltd
+KOTAKBANK,2019,2020,Growth Investor,Reinvestor,0,Kotak Mahindra Bank Ltd
+KOTAKBANK,2021,2022,Reinvestor,Growth Investor,0,Kotak Mahindra Bank Ltd
+KOTAKBANK,2022,2023,Growth Investor,Lending Growth (Financials),0,Kotak Mahindra Bank Ltd
+KOTAKBANK,2023,2024,Lending Growth (Financials),Growth Investor,1,Kotak Mahindra Bank Ltd
+LICI,2019,2020,Harvester,Reinvestor,0,Life Insurance Corporation of India
+LICI,2020,2021,Reinvestor,Harvester,0,Life Insurance Corporation of India
+LICI,2021,2022,Harvester,Lending Growth (Financials),0,Life Insurance Corporation of India
+LICI,2022,2023,Lending Growth (Financials),Reinvestor,0,Life Insurance Corporation of India
+LODHA,2015,2016,Unknown,Growth Investor,0,Macrotech Developers Ltd
+LODHA,2016,2017,Growth Investor,Reinvestor,0,Macrotech Developers Ltd
+LODHA,2017,2018,Reinvestor,Growth Investor,0,Macrotech Developers Ltd
+LODHA,2018,2019,Growth Investor,Distress Signal,0,Macrotech Developers Ltd
+LODHA,2019,2020,Distress Signal,Harvester,0,Macrotech Developers Ltd
+LODHA,2023,2024,Harvester,Growth Investor,1,Macrotech Developers Ltd
+LT,2016,2017,Distress Signal,Growth Investor,0,Larsen & Toubro Ltd
+LT,2017,2018,Growth Investor,Distress Signal,0,Larsen & Toubro Ltd
+LT,2019,2020,Distress Signal,Growth Investor,0,Larsen & Toubro Ltd
+LT,2020,2021,Growth Investor,Shareholder Returns,0,Larsen & Toubro Ltd
+LT,2021,2022,Shareholder Returns,Reinvestor,0,Larsen & Toubro Ltd
+LT,2023,2024,Reinvestor,Harvester,1,Larsen & Toubro Ltd
+LTIM,2013,2014,Shareholder Returns,Harvester,0,LTIMindtree Ltd
+LTIM,2014,2015,Harvester,Shareholder Returns,0,LTIMindtree Ltd
+LTIM,2016,2017,Shareholder Returns,Reinvestor,0,LTIMindtree Ltd
+LTIM,2021,2022,Reinvestor,Shareholder Returns,0,LTIMindtree Ltd
+M&M,2014,2015,Distress Signal,Growth Investor,0,Mahindra & Mahindra Ltd
+M&M,2018,2019,Growth Investor,Distress Signal,0,Mahindra & Mahindra Ltd
+M&M,2020,2021,Distress Signal,Growth Investor,0,Mahindra & Mahindra Ltd
+M&M,2021,2022,Growth Investor,Reinvestor,0,Mahindra & Mahindra Ltd
+M&M,2022,2023,Reinvestor,Distress Signal,0,Mahindra & Mahindra Ltd
+MARUTI,2021,2022,Reinvestor,Shareholder Returns,0,Maruti Suzuki India Ltd
+MARUTI,2022,2023,Shareholder Returns,Reinvestor,0,Maruti Suzuki India Ltd
+MOTHERSON,2014,2015,Reinvestor,Growth Investor,0,Samvardhana Motherson International Ltd
+MOTHERSON,2015,2016,Growth Investor,Reinvestor,0,Samvardhana Motherson International Ltd
+MOTHERSON,2016,2017,Reinvestor,Growth Investor,0,Samvardhana Motherson International Ltd
+MOTHERSON,2017,2018,Growth Investor,Reinvestor,0,Samvardhana Motherson International Ltd
+MOTHERSON,2019,2020,Reinvestor,Shareholder Returns,0,Samvardhana Motherson International Ltd
+MOTHERSON,2021,2022,Shareholder Returns,Reinvestor,0,Samvardhana Motherson International Ltd
+MOTHERSON,2023,2024,Reinvestor,Growth Investor,1,Samvardhana Motherson International Ltd
+NAUKRI,2013,2014,Reinvestor,Growth Investor,0,Info Edge (India) Ltd
+NAUKRI,2015,2016,Growth Investor,Reinvestor,0,Info Edge (India) Ltd
+NAUKRI,2019,2020,Reinvestor,Harvester,0,Info Edge (India) Ltd
+NAUKRI,2020,2021,Harvester,Growth Investor,0,Info Edge (India) Ltd
+NESTLEIND,2018,2019,Shareholder Returns,Harvester,0,Nestle India Ltd
+NESTLEIND,2019,2020,Harvester,Shareholder Returns,0,Nestle India Ltd
+NHPC,2015,2016,Reinvestor,Shareholder Returns,0,NHPC Ltd
+NHPC,2019,2020,Shareholder Returns,Growth Investor,0,NHPC Ltd
+NHPC,2020,2021,Growth Investor,Shareholder Returns,0,NHPC Ltd
+NTPC,2013,2014,Growth Investor,Shareholder Returns,0,NTPC Ltd
+NTPC,2014,2015,Shareholder Returns,Reinvestor,0,NTPC Ltd
+NTPC,2016,2017,Reinvestor,Growth Investor,0,NTPC Ltd
+NTPC,2020,2021,Growth Investor,Shareholder Returns,0,NTPC Ltd
+NTPC,2023,2024,Shareholder Returns,Reinvestor,1,NTPC Ltd
+ONGC,2013,2014,Reinvestor,Growth Investor,0,Oil & Natural Gas Corpn Ltd
+ONGC,2014,2015,Growth Investor,Shareholder Returns,0,Oil & Natural Gas Corpn Ltd
+ONGC,2017,2018,Shareholder Returns,Growth Investor,0,Oil & Natural Gas Corpn Ltd
+ONGC,2018,2019,Growth Investor,Reinvestor,0,Oil & Natural Gas Corpn Ltd
+ONGC,2019,2020,Reinvestor,Shareholder Returns,0,Oil & Natural Gas Corpn Ltd
+ONGC,2020,2021,Shareholder Returns,Reinvestor,0,Oil & Natural Gas Corpn Ltd
+ONGC,2022,2023,Reinvestor,Shareholder Returns,0,Oil & Natural Gas Corpn Ltd
+ONGC,2023,2024,Shareholder Returns,Reinvestor,1,Oil & Natural Gas Corpn Ltd
+PFC,2016,2017,Lending Growth (Financials),Growth Investor,0,Power Finance Corporation Ltd
+PFC,2017,2018,Growth Investor,Lending Growth (Financials),0,Power Finance Corporation Ltd
+PFC,2021,2022,Lending Growth (Financials),Reinvestor,0,Power Finance Corporation Ltd
+PFC,2022,2023,Reinvestor,Lending Growth (Financials),0,Power Finance Corporation Ltd
+PIDILITIND,2016,2017,Reinvestor,Growth Investor,0,Pidilite Industries Ltd
+PIDILITIND,2017,2018,Growth Investor,Harvester,0,Pidilite Industries Ltd
+PIDILITIND,2018,2019,Harvester,Reinvestor,0,Pidilite Industries Ltd
+PIDILITIND,2019,2020,Reinvestor,Harvester,0,Pidilite Industries Ltd
+PIDILITIND,2020,2021,Harvester,Reinvestor,0,Pidilite Industries Ltd
+PIDILITIND,2021,2022,Reinvestor,Shareholder Returns,0,Pidilite Industries Ltd
+PNB,2013,2014,Lending Growth (Financials),Growth Investor,0,Punjab National Bank
+PNB,2016,2017,Growth Investor,Harvester,0,Punjab National Bank
+PNB,2017,2018,Harvester,Lending Growth (Financials),0,Punjab National Bank
+PNB,2020,2021,Lending Growth (Financials),Growth Investor,0,Punjab National Bank
+PNB,2023,2024,Growth Investor,Lending Growth (Financials),1,Punjab National Bank
+POWERGRID,2018,2019,Growth Investor,Shareholder Returns,0,Power Grid Corporation of India Ltd
+POWERGRID,2021,2022,Shareholder Returns,Harvester,0,Power Grid Corporation of India Ltd
+POWERGRID,2022,2023,Harvester,Shareholder Returns,0,Power Grid Corporation of India Ltd
+RECLTD,2016,2017,Lending Growth (Financials),Reinvestor,0,REC Ltd
+RECLTD,2017,2018,Reinvestor,Lending Growth (Financials),0,REC Ltd
+RELIANCE,2015,2016,Growth Investor,Reinvestor,0,Reliance Industries Ltd
+RELIANCE,2016,2017,Reinvestor,Growth Investor,0,Reliance Industries Ltd
+RELIANCE,2017,2018,Growth Investor,Reinvestor,0,Reliance Industries Ltd
+RELIANCE,2018,2019,Reinvestor,Growth Investor,0,Reliance Industries Ltd
+RELIANCE,2019,2020,Growth Investor,Reinvestor,0,Reliance Industries Ltd
+RELIANCE,2020,2021,Reinvestor,Growth Investor,0,Reliance Industries Ltd
+RELIANCE,2023,2024,Growth Investor,Reinvestor,1,Reliance Industries Ltd
+SBILIFE,2020,2021,Reinvestor,Growth Investor,0,SBI Life Insurance Company Ltd
+SBILIFE,2021,2022,Growth Investor,Reinvestor,0,SBI Life Insurance Company Ltd
+SBIN,2013,2014,Reinvestor,Growth Investor,0,State Bank of India
+SBIN,2014,2015,Growth Investor,Reinvestor,0,State Bank of India
+SBIN,2015,2016,Reinvestor,Growth Investor,0,State Bank of India
+SBIN,2016,2017,Growth Investor,Shareholder Returns,0,State Bank of India
+SBIN,2017,2018,Shareholder Returns,Lending Growth (Financials),0,State Bank of India
+SBIN,2018,2019,Lending Growth (Financials),Cash Accumulator,0,State Bank of India
+SBIN,2019,2020,Cash Accumulator,Growth Investor,0,State Bank of India
+SBIN,2021,2022,Growth Investor,Reinvestor,0,State Bank of India
+SBIN,2022,2023,Reinvestor,Lending Growth (Financials),0,State Bank of India
+SBIN,2023,2024,Lending Growth (Financials),Reinvestor,1,State Bank of India
+SHREECEM,2017,2018,Reinvestor,Growth Investor,0,Shree Cement Ltd
+SHREECEM,2018,2019,Growth Investor,Reinvestor,0,Shree Cement Ltd
+SHREECEM,2019,2020,Reinvestor,Growth Investor,0,Shree Cement Ltd
+SHREECEM,2020,2021,Growth Investor,Reinvestor,0,Shree Cement Ltd
+SIEMENS,2017,2018,Harvester,Reinvestor,0,Siemens Ltd
+SIEMENS,2019,2020,Reinvestor,Harvester,0,Siemens Ltd
+SIEMENS,2020,2021,Harvester,Reinvestor,0,Siemens Ltd
+SUNPHARMA,2013,2014,Reinvestor,Growth Investor,0,Sun Pharmaceuticals Industries Ltd
+SUNPHARMA,2014,2015,Growth Investor,Reinvestor,0,Sun Pharmaceuticals Industries Ltd
+SUNPHARMA,2020,2021,Reinvestor,Harvester,0,Sun Pharmaceuticals Industries Ltd
+SUNPHARMA,2021,2022,Harvester,Shareholder Returns,0,Sun Pharmaceuticals Industries Ltd
+SUNPHARMA,2022,2023,Shareholder Returns,Growth Investor,0,Sun Pharmaceuticals Industries Ltd
+SUNPHARMA,2023,2024,Growth Investor,Reinvestor,1,Sun Pharmaceuticals Industries Ltd
+TATACONSUM,2013,2014,Cash Accumulator,Reinvestor,0,Tata Consumer Products Ltd
+TATACONSUM,2015,2016,Reinvestor,Harvester,0,Tata Consumer Products Ltd
+TATACONSUM,2017,2018,Harvester,Reinvestor,0,Tata Consumer Products Ltd
+TATACONSUM,2018,2019,Reinvestor,Harvester,0,Tata Consumer Products Ltd
+TATACONSUM,2019,2020,Harvester,Shareholder Returns,0,Tata Consumer Products Ltd
+TATACONSUM,2023,2024,Shareholder Returns,Growth Investor,1,Tata Consumer Products Ltd
+TATAMOTORS,2014,2015,Reinvestor,Growth Investor,0,Tata Motors Ltd
+TATAMOTORS,2015,2016,Growth Investor,Reinvestor,0,Tata Motors Ltd
+TATAMOTORS,2016,2017,Reinvestor,Growth Investor,0,Tata Motors Ltd
+TATAMOTORS,2021,2022,Growth Investor,Reinvestor,0,Tata Motors Ltd
+TATAPOWER,2014,2015,Reinvestor,Shareholder Returns,0,Tata Power Company Ltd
+TATAPOWER,2016,2017,Shareholder Returns,Growth Investor,0,Tata Power Company Ltd
+TATAPOWER,2017,2018,Growth Investor,Reinvestor,0,Tata Power Company Ltd
+TATAPOWER,2019,2020,Reinvestor,Shareholder Returns,0,Tata Power Company Ltd
+TATAPOWER,2020,2021,Shareholder Returns,Harvester,0,Tata Power Company Ltd
+TATAPOWER,2021,2022,Harvester,Reinvestor,0,Tata Power Company Ltd
+TATAPOWER,2022,2023,Reinvestor,Growth Investor,0,Tata Power Company Ltd
+TATAPOWER,2023,2024,Growth Investor,Reinvestor,1,Tata Power Company Ltd
+TATASTEEL,2013,2014,Reinvestor,Growth Investor,0,Tata Steel Ltd
+TATASTEEL,2014,2015,Growth Investor,Reinvestor,0,Tata Steel Ltd
+TATASTEEL,2017,2018,Reinvestor,Growth Investor,0,Tata Steel Ltd
+TATASTEEL,2018,2019,Growth Investor,Reinvestor,0,Tata Steel Ltd
+TATASTEEL,2019,2020,Reinvestor,Shareholder Returns,0,Tata Steel Ltd
+TATASTEEL,2021,2022,Shareholder Returns,Reinvestor,0,Tata Steel Ltd
+TATASTEEL,2022,2023,Reinvestor,Shareholder Returns,0,Tata Steel Ltd
+TATASTEEL,2023,2024,Shareholder Returns,Reinvestor,1,Tata Steel Ltd
+TCS,2014,2015,Reinvestor,Shareholder Returns,0,Tata Consultancy Services Ltd
+TCS,2015,2016,Shareholder Returns,Reinvestor,0,Tata Consultancy Services Ltd
+TCS,2017,2018,Reinvestor,Harvester,0,Tata Consultancy Services Ltd
+TCS,2020,2021,Harvester,Shareholder Returns,0,Tata Consultancy Services Ltd
+TCS,2022,2023,Shareholder Returns,Harvester,0,Tata Consultancy Services Ltd
+TECHM,2013,2014,Growth Investor,Harvester,0,Tech Mahindra Ltd
+TECHM,2014,2015,Harvester,Reinvestor,0,Tech Mahindra Ltd
+TECHM,2019,2020,Reinvestor,Harvester,0,Tech Mahindra Ltd
+TECHM,2020,2021,Harvester,Shareholder Returns,0,Tech Mahindra Ltd
+TECHM,2021,2022,Shareholder Returns,Harvester,0,Tech Mahindra Ltd
+TECHM,2022,2023,Harvester,Shareholder Returns,0,Tech Mahindra Ltd
+TITAN,2013,2014,Reinvestor,Distress Signal,0,Titan Company Ltd
+TITAN,2014,2015,Distress Signal,Reinvestor,0,Titan Company Ltd
+TITAN,2017,2018,Reinvestor,Asset Liquidation,0,Titan Company Ltd
+TITAN,2018,2019,Asset Liquidation,Reinvestor,0,Titan Company Ltd
+TITAN,2019,2020,Reinvestor,Asset Liquidation,0,Titan Company Ltd
+TITAN,2020,2021,Asset Liquidation,Reinvestor,0,Titan Company Ltd
+TITAN,2021,2022,Reinvestor,Asset Liquidation,0,Titan Company Ltd
+TITAN,2022,2023,Asset Liquidation,Growth Investor,0,Titan Company Ltd
+TITAN,2023,2024,Growth Investor,Reinvestor,1,Titan Company Ltd
+TORNTPHARM,2015,2016,Growth Investor,Reinvestor,0,Torrent Pharmaceuticals Ltd
+TORNTPHARM,2017,2018,Reinvestor,Growth Investor,0,Torrent Pharmaceuticals Ltd
+TORNTPHARM,2018,2019,Growth Investor,Shareholder Returns,0,Torrent Pharmaceuticals Ltd
+TORNTPHARM,2019,2020,Shareholder Returns,Harvester,0,Torrent Pharmaceuticals Ltd
+TORNTPHARM,2020,2021,Harvester,Shareholder Returns,0,Torrent Pharmaceuticals Ltd
+TORNTPHARM,2022,2023,Shareholder Returns,Growth Investor,0,Torrent Pharmaceuticals Ltd
+TORNTPHARM,2023,2024,Growth Investor,Shareholder Returns,1,Torrent Pharmaceuticals Ltd
+TRENT,2013,2014,Growth Investor,Cash Burn,0,Trent Ltd
+TRENT,2014,2015,Cash Burn,Distress Signal,0,Trent Ltd
+TRENT,2015,2016,Distress Signal,Shareholder Returns,0,Trent Ltd
+TRENT,2016,2017,Shareholder Returns,Reinvestor,0,Trent Ltd
+TRENT,2017,2018,Reinvestor,Shareholder Returns,0,Trent Ltd
+TRENT,2018,2019,Shareholder Returns,Growth Investor,0,Trent Ltd
+TRENT,2020,2021,Growth Investor,Harvester,0,Trent Ltd
+TRENT,2022,2023,Harvester,Reinvestor,0,Trent Ltd
+TVSMOTOR,2014,2015,Reinvestor,Growth Investor,0,TVS Motor Company Ltd
+TVSMOTOR,2015,2016,Growth Investor,Reinvestor,0,TVS Motor Company Ltd
+TVSMOTOR,2017,2018,Reinvestor,Growth Investor,0,TVS Motor Company Ltd
+TVSMOTOR,2018,2019,Growth Investor,Distress Signal,0,TVS Motor Company Ltd
+TVSMOTOR,2019,2020,Distress Signal,Growth Investor,0,TVS Motor Company Ltd
+TVSMOTOR,2021,2022,Growth Investor,Distress Signal,0,TVS Motor Company Ltd

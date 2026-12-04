@@ -1,0 +1,13 @@
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+extend-exclude = ["data", "output", "reports"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/dashboard/*_manual.py" = ["E402"]
+"tests/dashboard/measure_profile_load.py" = ["E402"]

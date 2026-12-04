@@ -1,0 +1,467 @@
+company_id,type,rule_id,text,confidence_pct,uses_simulated_data,has_source_entry,sentiment,rule_triggered
+ABB,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+ABB,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+ABB,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,87.9,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+ABB,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+ABB,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,80.7,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+ABB,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,74.6,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+ABB,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,69.3,False,0,1.0,PRO_09_EPS_CAGR_15
+ABB,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,62.0,False,0,1.0,PRO_06_PAT_CAGR_20
+ABB,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year profit growth (sector percentile 29),65.3,False,0,0.0,REL_02_SECTOR_WEAKNESS
+ADANIENSOL,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,73.1,False,0,1.0,PRO_05_OPM_ABOVE_25
+ADANIENSOL,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66.7,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ADANIENSOL,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,83.5,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+ADANIENSOL,con,CON_01_HIGH_DE_NON_FINANCIAL,Debt-to-equity ratio of 2.93x is elevated for a non-financial company and warrants monitoring,68.2,False,0,1.0,CON_01_HIGH_DE_NON_FINANCIAL
+ADANIENSOL,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,67.3,False,0,-1.0,CON_10_ROCE_BELOW_10
+ADANIENT,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+ADANIENT,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,90.1,False,0,1.0,PRO_06_PAT_CAGR_20
+ADANIENT,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,83.7,False,0,1.0,PRO_09_EPS_CAGR_15
+ADANIENT,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,69.4,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ADANIENT,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,73.8,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+ADANIENT,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,67.1,False,0,-1.0,CON_10_ROCE_BELOW_10
+ADANIGREEN,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ADANIGREEN,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,95.0,False,0,1.0,PRO_05_OPM_ABOVE_25
+ADANIGREEN,con,CON_01_HIGH_DE_NON_FINANCIAL,Debt-to-equity ratio of 6.60x is elevated for a non-financial company and warrants monitoring,95.0,False,0,1.0,CON_01_HIGH_DE_NON_FINANCIAL
+ADANIGREEN,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,95.0,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+ADANIGREEN,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,69.6,False,0,-1.0,CON_10_ROCE_BELOW_10
+ADANIPORTS,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,95.0,False,0,1.0,PRO_05_OPM_ABOVE_25
+ADANIPORTS,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+ADANIPORTS,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70.7,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ADANIPORTS,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year profit growth (sector percentile 44),62.1,False,0,0.0,REL_02_SECTOR_WEAKNESS
+ADANIPOWER,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+ADANIPOWER,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+ADANIPOWER,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+ADANIPOWER,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,75.7,False,0,1.0,PRO_05_OPM_ABOVE_25
+ADANIPOWER,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,71.6,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+ADANIPOWER,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,62.5,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ADANIPOWER,con,REL_04_DATA_GAP,No significant weakness identified against the rules; monitor valuation,61.0,False,0,0.0,REL_04_DATA_GAP
+AMBUJACEM,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+AMBUJACEM,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,76.6,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+AMBUJACEM,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,76.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+AMBUJACEM,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,63.1,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+APOLLOHOSP,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+APOLLOHOSP,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,84.5,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+APOLLOHOSP,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,80.9,False,0,1.0,PRO_09_EPS_CAGR_15
+APOLLOHOSP,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,78.8,False,0,1.0,PRO_06_PAT_CAGR_20
+APOLLOHOSP,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,77.1,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+APOLLOHOSP,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 14),68.1,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+ASIANPAINT,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+ASIANPAINT,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,87.1,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+ASIANPAINT,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,76.9,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+ASIANPAINT,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,68.4,False,0,1.0,PRO_09_EPS_CAGR_15
+ASIANPAINT,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,65.9,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+ASIANPAINT,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,64.1,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+ASIANPAINT,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,61.0,False,0,1.0,PRO_06_PAT_CAGR_20
+ASIANPAINT,con,CON_08_DE_RISING_3Y,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,61.6,False,0,0.0,CON_08_DE_RISING_3Y
+ATGL,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,74.2,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ATGL,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,73.4,False,0,1.0,PRO_09_EPS_CAGR_15
+ATGL,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,66.5,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+ATGL,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,64.5,False,0,1.0,PRO_06_PAT_CAGR_20
+ATGL,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,61.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+ATGL,con,REL_04_DATA_GAP,No significant weakness identified against the rules; monitor valuation,61.0,False,0,0.0,REL_04_DATA_GAP
+AXISBANK,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+AXISBANK,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,88.1,False,0,1.0,PRO_09_EPS_CAGR_15
+AXISBANK,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,83.0,False,0,1.0,PRO_06_PAT_CAGR_20
+AXISBANK,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on capital employed (sector percentile 19),67.2,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+BAJAJ-AUTO,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+BAJAJ-AUTO,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,84.5,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+BAJAJ-AUTO,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,82.3,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+BAJAJ-AUTO,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,62.9,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BAJAJ-AUTO,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,61.1,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+BAJAJ-AUTO,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year profit growth (sector percentile 31),64.8,False,0,0.0,REL_02_SECTOR_WEAKNESS
+BAJAJFINSV,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73.9,False,0,1.0,PRO_04_REVENUE_CAGR_15
+BAJAJFINSV,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,67.8,False,0,1.0,PRO_09_EPS_CAGR_15
+BAJAJFINSV,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,66.5,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BAJAJFINSV,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,64.4,False,0,1.0,PRO_06_PAT_CAGR_20
+BAJAJFINSV,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,61.2,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+BAJAJFINSV,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 35),64.0,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+BAJAJHLDNG,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0,False,0,1.0,PRO_04_REVENUE_CAGR_15
+BAJAJHLDNG,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,65.6,False,0,1.0,PRO_09_EPS_CAGR_15
+BAJAJHLDNG,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 27),65.5,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+BAJFINANCE,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,81.8,False,0,1.0,PRO_04_REVENUE_CAGR_15
+BAJFINANCE,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,77.6,False,0,1.0,PRO_09_EPS_CAGR_15
+BAJFINANCE,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,71.6,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BAJFINANCE,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,70.9,False,0,1.0,PRO_06_PAT_CAGR_20
+BAJFINANCE,con,REL_04_DATA_GAP,No significant weakness identified against the rules; monitor valuation,61.0,False,0,0.0,REL_04_DATA_GAP
+BANKBARODA,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0,False,0,1.0,PRO_06_PAT_CAGR_20
+BANKBARODA,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0,False,0,1.0,PRO_09_EPS_CAGR_15
+BANKBARODA,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+BANKBARODA,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BANKBARODA,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65.8,False,0,1.0,PRO_04_REVENUE_CAGR_15
+BANKBARODA,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 9),69.2,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+BEL,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+BEL,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,72.5,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BEL,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 44),62.1,False,0,0.0,REL_02_SECTOR_WEAKNESS
+BHARTIARTL,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,95.0,False,0,1.0,PRO_05_OPM_ABOVE_25
+BHARTIARTL,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0,False,0,1.0,PRO_09_EPS_CAGR_15
+BHARTIARTL,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BHARTIARTL,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,81.4,False,0,1.0,PRO_06_PAT_CAGR_20
+BHARTIARTL,con,CON_01_HIGH_DE_NON_FINANCIAL,Debt-to-equity ratio of 2.61x is elevated for a non-financial company and warrants monitoring,65.3,False,0,1.0,CON_01_HIGH_DE_NON_FINANCIAL
+BHEL,pro,REL_01_SECTOR_STRENGTH,Above the sector median on leverage (D/E) (sector percentile 67),64.3,False,0,1.0,REL_01_SECTOR_STRENGTH
+BHEL,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,95.0,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+BHEL,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,94.1,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+BHEL,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,90.1,False,0,-1.0,CON_10_ROCE_BELOW_10
+BOSCHLTD,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+BOSCHLTD,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+BOSCHLTD,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+BOSCHLTD,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,91.2,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+BOSCHLTD,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+BOSCHLTD,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+BOSCHLTD,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,66.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BOSCHLTD,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 21),66.7,False,0,0.0,REL_02_SECTOR_WEAKNESS
+BPCL,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BPCL,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+BPCL,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,78.3,False,0,1.0,PRO_09_EPS_CAGR_15
+BPCL,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,66.8,False,0,1.0,PRO_06_PAT_CAGR_20
+BPCL,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,61.2,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+BPCL,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 14),68.1,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+BRITANNIA,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95.0,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+BRITANNIA,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,70.2,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+BRITANNIA,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,69.3,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+BRITANNIA,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 14),68.1,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+CANBK,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0,False,0,1.0,PRO_06_PAT_CAGR_20
+CANBK,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0,False,0,1.0,PRO_09_EPS_CAGR_15
+CANBK,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+CANBK,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+CANBK,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,67.4,False,0,1.0,PRO_04_REVENUE_CAGR_15
+CANBK,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 5),70.1,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+CHOLAFIN,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,76.2,False,0,1.0,PRO_04_REVENUE_CAGR_15
+CHOLAFIN,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,70.2,False,0,1.0,PRO_09_EPS_CAGR_15
+CHOLAFIN,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,63.9,False,0,1.0,PRO_06_PAT_CAGR_20
+CHOLAFIN,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,63.3,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+CHOLAFIN,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 32),64.6,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+CIPLA,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,90.8,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+CIPLA,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,88.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+CIPLA,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+CIPLA,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+CIPLA,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,69.6,False,0,1.0,PRO_09_EPS_CAGR_15
+CIPLA,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,63.2,False,0,1.0,PRO_06_PAT_CAGR_20
+CIPLA,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,61.3,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+CIPLA,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 29),65.3,False,0,0.0,REL_02_SECTOR_WEAKNESS
+COALINDIA,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95.0,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+COALINDIA,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+COALINDIA,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,93.3,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+COALINDIA,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,81.1,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+COALINDIA,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,72.2,False,0,1.0,PRO_05_OPM_ABOVE_25
+COALINDIA,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,62.6,False,0,1.0,PRO_09_EPS_CAGR_15
+COALINDIA,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 33),64.3,False,0,0.0,REL_02_SECTOR_WEAKNESS
+DABUR,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+DABUR,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,79.9,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+DABUR,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,71.6,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+DABUR,con,CON_08_DE_RISING_3Y,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,62.5,False,0,0.0,CON_08_DE_RISING_3Y
+DIVISLAB,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+DIVISLAB,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+DIVISLAB,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+DIVISLAB,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,64.4,False,0,1.0,PRO_05_OPM_ABOVE_25
+DIVISLAB,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 14),68.1,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+DLF,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,81.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+DLF,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,73.5,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+DLF,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,71.3,False,0,1.0,PRO_05_OPM_ABOVE_25
+DLF,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,68.1,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+DLF,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,95.0,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+DLF,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,79.4,False,0,-1.0,CON_10_ROCE_BELOW_10
+DMART,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+DMART,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+DMART,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+DMART,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,72.8,False,0,1.0,PRO_04_REVENUE_CAGR_15
+DMART,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,70.8,False,0,1.0,PRO_09_EPS_CAGR_15
+DMART,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,65.8,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+DMART,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,63.5,False,0,1.0,PRO_06_PAT_CAGR_20
+DMART,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 15),67.9,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+DRREDDY,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+DRREDDY,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+DRREDDY,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,90.4,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+DRREDDY,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,85.1,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+DRREDDY,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,72.4,False,0,1.0,PRO_09_EPS_CAGR_15
+DRREDDY,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,64.6,False,0,1.0,PRO_05_OPM_ABOVE_25
+DRREDDY,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,64.0,False,0,1.0,PRO_06_PAT_CAGR_20
+DRREDDY,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 43),62.4,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+EICHERMOT,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+EICHERMOT,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+EICHERMOT,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,93.7,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+EICHERMOT,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+EICHERMOT,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,84.5,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+EICHERMOT,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,63.8,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+EICHERMOT,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,61.7,False,0,1.0,PRO_05_OPM_ABOVE_25
+EICHERMOT,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year profit growth (sector percentile 46),61.8,False,0,0.0,REL_02_SECTOR_WEAKNESS
+GAIL,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,71.9,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+GAIL,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year profit growth (sector percentile 17),67.7,False,0,0.0,REL_02_SECTOR_WEAKNESS
+GODREJCP,pro,REL_03_GENERIC,Company is a constituent of the Nifty 100 index,61.0,False,0,0.0,REL_03_GENERIC
+GODREJCP,con,CON_04_NET_LOSS,Company reported a net loss in the most recent financial year,91.5,False,0,-1.0,CON_04_NET_LOSS
+GRASIM,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+GRASIM,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,77.8,False,0,1.0,PRO_09_EPS_CAGR_15
+GRASIM,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,70.9,False,0,1.0,PRO_06_PAT_CAGR_20
+GRASIM,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,61.0,False,0,-1.0,CON_10_ROCE_BELOW_10
+HAL,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+HAL,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+HAL,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,76.3,False,0,1.0,PRO_09_EPS_CAGR_15
+HAL,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,70.8,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+HAL,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,69.9,False,0,1.0,PRO_05_OPM_ABOVE_25
+HAL,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,67.6,False,0,1.0,PRO_06_PAT_CAGR_20
+HAL,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 22),66.6,False,0,0.0,REL_02_SECTOR_WEAKNESS
+HAVELLS,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+HAVELLS,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,73.4,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+HAVELLS,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,68.4,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+HAVELLS,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 33),64.3,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+HCLTECH,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+HCLTECH,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,91.9,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+HCLTECH,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,75.3,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+HCLTECH,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,63.2,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+HCLTECH,con,CON_03_OPM_DECLINING_3Y,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,76.0,False,0,0.0,CON_03_OPM_DECLINING_3Y
+HDFCBANK,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,76.2,False,1,1.0,PRO_04_REVENUE_CAGR_15
+HDFCBANK,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,64.5,False,1,1.0,PRO_06_PAT_CAGR_20
+HDFCBANK,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,64.5,False,1,1.0,PRO_11_OPERATING_LEVERAGE
+HDFCBANK,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,61.0,False,1,1.0,PRO_09_EPS_CAGR_15
+HDFCBANK,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 36),63.7,False,1,-1.0,REL_02_SECTOR_WEAKNESS
+HDFCLIFE,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,74.4,False,0,1.0,PRO_04_REVENUE_CAGR_15
+HDFCLIFE,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year profit growth (sector percentile 10),69.1,False,0,0.0,REL_02_SECTOR_WEAKNESS
+HEROMOTOCO,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+HEROMOTOCO,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+HEROMOTOCO,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,70.0,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+HINDALCO,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+HINDALCO,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,65.8,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+HINDALCO,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,65.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+HINDALCO,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 22),66.6,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+HINDUNILVR,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+HINDUNILVR,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,92.5,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+HINDUNILVR,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+HINDUNILVR,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,67.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+HINDUNILVR,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,63.8,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+HINDUNILVR,con,CON_08_DE_RISING_3Y,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,61.0,False,0,0.0,CON_08_DE_RISING_3Y
+ICICIBANK,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0,False,0,1.0,PRO_06_PAT_CAGR_20
+ICICIBANK,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0,False,0,1.0,PRO_09_EPS_CAGR_15
+ICICIBANK,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+ICICIBANK,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,77.7,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+ICICIBANK,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,65.3,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ICICIBANK,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 41),62.8,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+ICICIGI,pro,REL_01_SECTOR_STRENGTH,Above the sector median on return on capital employed (sector percentile 95),70.0,False,0,1.0,REL_01_SECTOR_STRENGTH
+ICICIGI,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 18),67.4,False,0,0.0,REL_02_SECTOR_WEAKNESS
+ICICIPRULI,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,64.3,False,0,1.0,PRO_04_REVENUE_CAGR_15
+ICICIPRULI,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 4),70.1,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+INDIGO,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0,False,0,1.0,PRO_06_PAT_CAGR_20
+INDIGO,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0,False,0,1.0,PRO_09_EPS_CAGR_15
+INDIGO,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+INDIGO,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,91.8,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+INDIGO,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,81.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+INDIGO,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,70.1,False,0,1.0,PRO_04_REVENUE_CAGR_15
+INDIGO,con,REL_04_DATA_GAP,"3 balance-sheet-based ratios are unavailable, which limits the analysis",61.0,False,0,0.0,REL_04_DATA_GAP
+INDUSINDBK,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,87.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+INDUSINDBK,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,75.4,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+INDUSINDBK,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,62.4,False,0,1.0,PRO_06_PAT_CAGR_20
+INDUSINDBK,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,61.3,False,0,1.0,PRO_09_EPS_CAGR_15
+INDUSINDBK,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,61.2,False,0,1.0,PRO_04_REVENUE_CAGR_15
+INDUSINDBK,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 27),65.5,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+INFY,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,1,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+INFY,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,89.4,True,1,1.0,PRO_08_DIVIDEND_YIELD_FCF
+INFY,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,84.5,False,1,1.0,PRO_02_FCF_POSITIVE_5Y
+INFY,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,76.4,False,1,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+INFY,con,CON_03_OPM_DECLINING_3Y,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,74.2,False,1,0.0,CON_03_OPM_DECLINING_3Y
+IOC,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,88.2,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+IOC,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+IOC,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,67.2,False,0,1.0,PRO_09_EPS_CAGR_15
+IOC,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,61.0,False,0,1.0,PRO_06_PAT_CAGR_20
+IOC,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,61.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+IOC,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 7),69.6,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+IRCTC,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+IRCTC,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+IRCTC,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,86.2,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+IRCTC,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,85.2,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+IRCTC,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+IRCTC,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,78.9,False,0,1.0,PRO_09_EPS_CAGR_15
+IRCTC,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,73.1,False,0,1.0,PRO_05_OPM_ABOVE_25
+IRCTC,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,70.7,False,0,1.0,PRO_06_PAT_CAGR_20
+IRCTC,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,66.9,False,0,1.0,PRO_04_REVENUE_CAGR_15
+IRCTC,con,REL_04_DATA_GAP,No significant weakness identified against the rules; monitor valuation,61.0,False,0,0.0,REL_04_DATA_GAP
+IRFC,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,69.7,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+IRFC,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,69.5,False,0,1.0,PRO_04_REVENUE_CAGR_15
+IRFC,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,67.2,False,0,1.0,PRO_09_EPS_CAGR_15
+IRFC,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,63.8,False,0,1.0,PRO_06_PAT_CAGR_20
+IRFC,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 18),67.4,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+ITC,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+ITC,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+ITC,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,91.6,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+ITC,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+ITC,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+ITC,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,76.8,False,0,1.0,PRO_05_OPM_ABOVE_25
+ITC,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,68.4,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+ITC,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,65.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+ITC,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year profit growth (sector percentile 33),64.3,False,0,0.0,REL_02_SECTOR_WEAKNESS
+JINDALSTEL,pro,REL_01_SECTOR_STRENGTH,Above the sector median on return on equity (sector percentile 67),64.3,False,0,1.0,REL_01_SECTOR_STRENGTH
+JINDALSTEL,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,72.6,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+JIOFIN,pro,REL_01_SECTOR_STRENGTH,Above the sector median on net profit margin (sector percentile 96),70.1,False,0,1.0,REL_01_SECTOR_STRENGTH
+JIOFIN,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 5),70.1,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+JSWENERGY,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+JSWENERGY,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,90.6,False,0,1.0,PRO_05_OPM_ABOVE_25
+JSWENERGY,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,67.2,False,0,1.0,PRO_09_EPS_CAGR_15
+JSWENERGY,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,61.0,False,0,1.0,PRO_06_PAT_CAGR_20
+JSWENERGY,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,70.9,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+JSWENERGY,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,70.0,False,0,-1.0,CON_10_ROCE_BELOW_10
+JSWENERGY,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,61.1,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+JSWSTEEL,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,61.4,False,0,1.0,PRO_04_REVENUE_CAGR_15
+JSWSTEEL,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 11),68.8,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+KOTAKBANK,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,76.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+KOTAKBANK,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,67.6,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+KOTAKBANK,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66.1,False,0,1.0,PRO_09_EPS_CAGR_15
+KOTAKBANK,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,61.0,False,0,1.0,PRO_06_PAT_CAGR_20
+KOTAKBANK,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 27),65.5,False,0,0.0,REL_02_SECTOR_WEAKNESS
+LICI,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0,False,0,1.0,PRO_06_PAT_CAGR_20
+LICI,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+LICI,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,88.7,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+LICI,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 5),70.1,False,0,0.0,REL_02_SECTOR_WEAKNESS
+LODHA,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+LODHA,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,61.2,False,0,1.0,PRO_05_OPM_ABOVE_25
+LODHA,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,87.4,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+LODHA,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,61.0,False,0,-1.0,CON_10_ROCE_BELOW_10
+LT,pro,REL_03_GENERIC,Company is a constituent of the Nifty 100 index,61.0,False,0,0.0,REL_03_GENERIC
+LT,con,CON_03_OPM_DECLINING_3Y,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,73.1,False,0,0.0,CON_03_OPM_DECLINING_3Y
+LTIM,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+LTIM,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0,False,0,1.0,PRO_04_REVENUE_CAGR_15
+LTIM,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,94.0,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+LTIM,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,79.2,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+LTIM,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,65.6,False,0,1.0,PRO_06_PAT_CAGR_20
+LTIM,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,65.1,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+LTIM,con,CON_03_OPM_DECLINING_3Y,Operating margins declining for 3 consecutive years suggest pricing or cost pressure,74.2,False,0,0.0,CON_03_OPM_DECLINING_3Y
+M&M,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,82.1,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+M&M,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,61.6,False,0,1.0,PRO_09_EPS_CAGR_15
+M&M,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on capital employed (sector percentile 8),69.5,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+MARUTI,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+MARUTI,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+MARUTI,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+MARUTI,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+MARUTI,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,63.5,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+MARUTI,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 23),66.4,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+MOTHERSON,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,84.5,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+MOTHERSON,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,62.5,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+MOTHERSON,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 7),69.6,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+NAUKRI,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+NAUKRI,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,76.6,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+NAUKRI,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,64.9,False,0,1.0,PRO_04_REVENUE_CAGR_15
+NAUKRI,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,64.3,False,0,1.0,PRO_05_OPM_ABOVE_25
+NAUKRI,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,88.0,False,0,-1.0,CON_10_ROCE_BELOW_10
+NESTLEIND,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95.0,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+NESTLEIND,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+NESTLEIND,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,87.3,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+NESTLEIND,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,85.9,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+NESTLEIND,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,61.0,False,0,1.0,PRO_09_EPS_CAGR_15
+NESTLEIND,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,61.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+NESTLEIND,con,REL_04_DATA_GAP,No significant weakness identified against the rules; monitor valuation,61.0,False,0,0.0,REL_04_DATA_GAP
+NHPC,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+NHPC,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,94.9,False,0,1.0,PRO_05_OPM_ABOVE_25
+NHPC,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,73.7,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+NHPC,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,61.1,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+NHPC,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,85.7,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+NHPC,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,77.2,False,0,-1.0,CON_10_ROCE_BELOW_10
+NHPC,con,CON_12_REVENUE_CAGR_BELOW_5,Revenue growing at below 5% over 5 years lags inflation and suggests limited business momentum,72.6,False,0,-1.0,CON_12_REVENUE_CAGR_BELOW_5
+NHPC,con,CON_08_DE_RISING_3Y,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,64.7,False,0,0.0,CON_08_DE_RISING_3Y
+NTPC,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,65.4,False,0,1.0,PRO_05_OPM_ABOVE_25
+NTPC,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,69.1,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+NTPC,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,64.0,False,0,-1.0,CON_10_ROCE_BELOW_10
+ONGC,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,81.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+ONGC,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,69.3,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+ONGC,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,61.2,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+ONGC,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 29),65.3,False,0,0.0,REL_02_SECTOR_WEAKNESS
+PFC,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,71.3,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+PFC,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,69.0,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+PFC,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 9),69.2,False,0,0.0,REL_02_SECTOR_WEAKNESS
+PIDILITIND,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+PIDILITIND,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+PIDILITIND,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+PIDILITIND,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,63.9,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+PIDILITIND,con,REL_04_DATA_GAP,No significant weakness identified against the rules; monitor valuation,61.0,False,0,0.0,REL_04_DATA_GAP
+PNB,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,78.7,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+PNB,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,62.1,False,0,1.0,PRO_04_REVENUE_CAGR_15
+PNB,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 22),66.7,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+POWERGRID,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,95.0,False,0,1.0,PRO_05_OPM_ABOVE_25
+POWERGRID,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,81.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+POWERGRID,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,75.3,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+POWERGRID,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,68.6,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+POWERGRID,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 21),66.7,False,0,0.0,REL_02_SECTOR_WEAKNESS
+RECLTD,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,75.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+RECLTD,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66.5,False,0,1.0,PRO_09_EPS_CAGR_15
+RECLTD,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 23),66.5,False,0,0.0,REL_02_SECTOR_WEAKNESS
+RELIANCE,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,90.9,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+RELIANCE,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,71.8,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+RELIANCE,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,63.8,False,0,-1.0,CON_10_ROCE_BELOW_10
+SBILIFE,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,81.5,False,1,1.0,PRO_04_REVENUE_CAGR_15
+SBILIFE,con,REL_02_SECTOR_WEAKNESS,Below the sector median on net profit margin (sector percentile 9),69.3,False,1,-1.0,REL_02_SECTOR_WEAKNESS
+SBIN,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0,False,0,1.0,PRO_06_PAT_CAGR_20
+SBIN,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0,False,0,1.0,PRO_09_EPS_CAGR_15
+SBIN,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+SBIN,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 14),68.3,False,0,0.0,REL_02_SECTOR_WEAKNESS
+SHREECEM,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+SHREECEM,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,76.8,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+SHREECEM,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,68.6,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+SHREECEM,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,62.3,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+SHREECEM,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 22),66.6,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+SHRIRAMFIN,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,71.5,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+SHRIRAMFIN,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,68.3,False,0,1.0,PRO_04_REVENUE_CAGR_15
+SHRIRAMFIN,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,64.1,False,0,1.0,PRO_06_PAT_CAGR_20
+SHRIRAMFIN,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 45),61.9,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+SIEMENS,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+SIEMENS,pro,PRO_03_DEBT_FREE,Debt-free balance sheet provides financial flexibility and eliminates interest burden,88.0,False,0,1.0,PRO_03_DEBT_FREE
+SIEMENS,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,85.1,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+SIEMENS,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,83.7,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+SIEMENS,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,80.2,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+SIEMENS,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66.5,False,0,1.0,PRO_09_EPS_CAGR_15
+SIEMENS,con,REL_04_DATA_GAP,No significant weakness identified against the rules; monitor valuation,61.0,False,0,0.0,REL_04_DATA_GAP
+SUNPHARMA,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+SUNPHARMA,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,92.1,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+SUNPHARMA,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,86.3,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+SUNPHARMA,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+SUNPHARMA,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,80.2,False,0,1.0,PRO_09_EPS_CAGR_15
+SUNPHARMA,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,65.3,False,0,1.0,PRO_06_PAT_CAGR_20
+SUNPHARMA,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,62.6,False,0,1.0,PRO_05_OPM_ABOVE_25
+SUNPHARMA,con,REL_02_SECTOR_WEAKNESS,Below the sector median on return on equity (sector percentile 43),62.4,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+TATACONSUM,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+TATACONSUM,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,73.4,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+TATACONSUM,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,73.2,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+TATACONSUM,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,62.2,False,0,1.0,PRO_04_REVENUE_CAGR_15
+TATACONSUM,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,61.9,False,0,1.0,PRO_06_PAT_CAGR_20
+TATACONSUM,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,61.0,False,0,-1.0,CON_10_ROCE_BELOW_10
+TATAMOTORS,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,83.1,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+TATAMOTORS,pro,PRO_12_ASSETS_UP_DEBT_DOWN,Growing asset base funded by internal accruals reflects self-sustaining growth,81.0,False,0,1.0,PRO_12_ASSETS_UP_DEBT_DOWN
+TATAMOTORS,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 29),65.3,False,0,0.0,REL_02_SECTOR_WEAKNESS
+TATAPOWER,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,61.2,False,0,1.0,PRO_04_REVENUE_CAGR_15
+TATAPOWER,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,66.7,False,0,-1.0,CON_10_ROCE_BELOW_10
+TATAPOWER,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,63.4,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+TATASTEEL,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,77.5,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+TATASTEEL,con,CON_04_NET_LOSS,Company reported a net loss in the most recent financial year,91.5,False,0,-1.0,CON_04_NET_LOSS
+TATASTEEL,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,70.8,False,0,-1.0,CON_10_ROCE_BELOW_10
+TATASTEEL,con,CON_05_REVENUE_DECLINING_2Y,Revenue contraction over 2 consecutive years indicates demand weakness or market share loss,70.6,False,0,-1.0,CON_05_REVENUE_DECLINING_2Y
+TATASTEEL,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,64.4,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA
+TCS,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,95.0,False,1,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+TCS,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,1,1.0,PRO_02_FCF_POSITIVE_5Y
+TCS,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,95.0,False,1,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+TCS,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,1,1.0,PRO_10_ROE_IMPROVING_3Y
+TCS,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,62.4,False,1,1.0,PRO_05_OPM_ABOVE_25
+TCS,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 40),63.0,False,1,0.0,REL_02_SECTOR_WEAKNESS
+TECHM,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,95.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+TECHM,pro,PRO_07_ICR_OVER_10_OR_DEBT_FREE,Very high interest coverage ratio reflects negligible financial stress from debt servicing,63.4,False,0,1.0,PRO_07_ICR_OVER_10_OR_DEBT_FREE
+TECHM,con,CON_07_PAYOUT_OVER_100,"Dividend payout ratio above 100% means the company is paying dividends from reserves, which is unsustainable",77.5,False,0,1.0,CON_07_PAYOUT_OVER_100
+TECHM,con,CON_10_ROCE_BELOW_10,Return on capital employed below 10% suggests the business is not generating sufficient returns on invested capital,62.8,False,0,-1.0,CON_10_ROCE_BELOW_10
+TITAN,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+TITAN,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,75.4,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+TITAN,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,73.8,False,0,1.0,PRO_04_REVENUE_CAGR_15
+TITAN,pro,PRO_01_ROE_ABOVE_20_SUSTAINED,Consistently high return on equity above 20% demonstrates exceptional capital efficiency,66.3,False,0,1.0,PRO_01_ROE_ABOVE_20_SUSTAINED
+TITAN,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,66.3,False,0,1.0,PRO_09_EPS_CAGR_15
+TITAN,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,61.0,False,0,1.0,PRO_06_PAT_CAGR_20
+TITAN,con,CON_08_DE_RISING_3Y,Rising debt-to-equity ratio over 3 years suggests increasing financial leverage risk,91.5,False,0,0.0,CON_08_DE_RISING_3Y
+TORNTPHARM,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+TORNTPHARM,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,81.5,False,0,1.0,PRO_09_EPS_CAGR_15
+TORNTPHARM,pro,PRO_02_FCF_POSITIVE_5Y,Strong free cash flow generation over 5 years signals healthy business fundamentals,81.0,False,0,1.0,PRO_02_FCF_POSITIVE_5Y
+TORNTPHARM,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,72.4,False,0,1.0,PRO_06_PAT_CAGR_20
+TORNTPHARM,pro,PRO_05_OPM_ABOVE_25,Operating profit margin above 25% indicates strong pricing power and cost discipline,69.0,False,0,1.0,PRO_05_OPM_ABOVE_25
+TORNTPHARM,con,REL_02_SECTOR_WEAKNESS,Below the sector median on 5-year sales growth (sector percentile 14),68.1,False,0,0.0,REL_02_SECTOR_WEAKNESS
+TRENT,pro,PRO_04_REVENUE_CAGR_15,Revenue growing at above 15% CAGR over 5 years reflects strong business momentum,95.0,False,0,1.0,PRO_04_REVENUE_CAGR_15
+TRENT,pro,PRO_06_PAT_CAGR_20,Net profit compounding at above 20% over 5 years creates significant shareholder value,95.0,False,0,1.0,PRO_06_PAT_CAGR_20
+TRENT,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,95.0,False,0,1.0,PRO_09_EPS_CAGR_15
+TRENT,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+TRENT,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,95.0,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+TRENT,pro,PRO_08_DIVIDEND_YIELD_FCF,Consistent dividend yield above 2% backed by positive free cash flow,80.4,True,0,1.0,PRO_08_DIVIDEND_YIELD_FCF
+TRENT,con,REL_02_SECTOR_WEAKNESS,Below the sector median on leverage (D/E) (sector percentile 46),61.8,False,0,-1.0,REL_02_SECTOR_WEAKNESS
+TVSMOTOR,pro,PRO_10_ROE_IMPROVING_3Y,Return on equity improving for 3 consecutive years shows strengthening business quality,95.0,False,0,1.0,PRO_10_ROE_IMPROVING_3Y
+TVSMOTOR,pro,PRO_11_OPERATING_LEVERAGE,Revenue growing slower than profits shows improving operating leverage and scale benefits,72.8,False,0,1.0,PRO_11_OPERATING_LEVERAGE
+TVSMOTOR,pro,PRO_09_EPS_CAGR_15,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding,65.8,False,0,1.0,PRO_09_EPS_CAGR_15
+TVSMOTOR,con,CON_02_FCF_NEGATIVE_3Y,Free cash flow negative for 3 consecutive years raises concern about cash generation quality,88.0,False,0,-0.333,CON_02_FCF_NEGATIVE_3Y
+TVSMOTOR,con,CON_01_HIGH_DE_NON_FINANCIAL,Debt-to-equity ratio of 3.83x is elevated for a non-financial company and warrants monitoring,76.0,False,0,1.0,CON_01_HIGH_DE_NON_FINANCIAL
+TVSMOTOR,con,CON_11_NET_DEBT_OVER_3X_EBITDA,Net debt exceeding 3 times EBITDA is a high leverage ratio and limits financial flexibility,70.7,False,0,1.0,CON_11_NET_DEBT_OVER_3X_EBITDA

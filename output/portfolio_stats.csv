@@ -1,0 +1,11 @@
+metric,column,n,P10,P25,P50,P75,P90,Mean,Std
+ROE,return_on_equity_pct,87,8.33,11.55,15.76,23.27,36.67,20.04,16.27
+ROCE,roce_pct,86,2.99,7.12,12.1,19.95,32.2,16.43,18.37
+Net margin,net_profit_margin_pct,92,4.62,7.25,14.21,20.35,29.25,20.02,45.18
+OPM,operating_profit_margin_pct,91,9.71,13.72,23.68,34.02,58.36,27.89,22.37
+D/E,debt_to_equity,87,0.01,0.06,0.43,1.65,6.51,1.73,2.91
+Interest coverage,interest_coverage,91,1.59,2.96,9.93,43.82,174.42,119.59,486.63
+Revenue CAGR 5Y,revenue_cagr_5y,91,5.84,8.44,11.84,17.18,21.09,12.95,7.38
+PAT CAGR 5Y,pat_cagr_5y,84,4.36,9.86,16.28,23.78,39.28,21.11,21.55
+FCF conversion,fcf_conversion_pct,89,-136.0,-17.03,27.18,50.54,74.27,-21.76,162.7
+Quality score,composite_quality_score,86,21.5,27.48,46.0,67.93,85.6,48.7,25.03
